@@ -21,10 +21,10 @@ Before starting check that no parts are missing.
 
 ## 1. Install FanPico (surface mounting)
 
-If you decide to mount Raspberry Pi Pico permanently on the board, solder it first.
+If you decide to mount Raspberry Pi Pico permanently on the board, start by soldering it first.
 Otherwise, if you decide to mount female headers to mount Pico, then that can be done as last step.
 
-Place Pico on the PCB and keep it aligned by using couple (3-pin) headers to temporarily hold it in place:
+Place Pico on the PCB. If not using Pico that has headers already soldered on then keep it aligned by using couple (3-pin) headers to temporarily hold it in place:
 ![IMG_7898](https://user-images.githubusercontent.com/1075726/217704961-b8be218c-b722-49e6-bc59-5425e8c656b7.jpeg)
 
 
@@ -90,7 +90,11 @@ There is several options to install a OLED display moduley.
 
 1) Solder module directly on the PCB (this keep unit profile 'flat').
 
-2) Solder 4-pin female header on the PCB
+2) Solder 4-pin female header on the PCB:
+
+![IMG_7910](https://user-images.githubusercontent.com/1075726/217710385-519e3494-0b87-460a-aeb0-f47ef0c15b5f.jpeg)
+![IMG_7911](https://user-images.githubusercontent.com/1075726/217710392-b4d15eba-620e-4254-9cf4-206af51ebfd4.jpeg)
+
 
 3) Solder 4-pin male header (right-angle or straight) and then use a 4-pin female to female jumper cable to relocate the OLED display (short distance away).
 
