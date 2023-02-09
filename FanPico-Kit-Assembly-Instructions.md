@@ -41,7 +41,7 @@ NOTE! Start by soldering one corner pad only.
 
 Next we'll want to install connectors.
 
-1) Place connectors (and the switch) on their places (if your kit contains different colored fan connectors use the 4 different color ones on the for "MBFAN" connectors)
+1) Place connectors (and the switch) on their places (if your kit contains different colored fan connectors, use the 4 different color ones  as the "MBFAN" connectors)
 
 ![IMG_7904](https://user-images.githubusercontent.com/1075726/217706015-940c7756-fcd0-43ca-a529-42c91acd0f2a.jpeg)
 
