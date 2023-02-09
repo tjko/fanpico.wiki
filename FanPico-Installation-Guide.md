@@ -32,11 +32,43 @@ Use jumper JP1 (Main Power) to select the power source.
 
 ## Power Consumption
 
-FanPico typically consumes under 100mA from 12V Input.
+FanPico typically consumes under 100mA from 12V Input. Power consumption can wary significantly depending on if using Pico or Pico W (WiFi can use significant amount of power) and if using OLED module or not.
 
-If powering FanPico unit from the "MB FAN1" connector, it is good to budget 200mA of the available power for FanPico.
+In power calculations it is probably best budget 200mA for the FanPico itself.
+
+### Power Limits
+
+AUX POWER input is meant to draw up to 3A (there is PolyFuse that will start limiting if usage goes over).
+
+MB FAN inputs should not draw more than the corresponding motherboard output is rated for. 
 
 ## Power Calculations
+
+To be sure that all Fans will get enough power and not too much current is drawn from any of the inputs (AUX POWER or MB FAN inputs) it is good to calculate (maximum) power consumption for each input.
+
+With modern motherboards (that generally provide at least 1A on each motherboard fan output) and modern fans (that typically rated around 0.3A at 12V)  FanPico can be safely powered from just only motherboard outputs. But it is still good idea to make sure not too much strain is put on motherboard fan outputs.
+
+### MB FAN Inputs
+
+Following "worksheet" could be used to determine that there is sufficient power available:
+
+Input|Input Max Current|Output 1|Output 1 Current|Output 2|Output 2 Current|FanPico Curent|Output Max Current
+-----|-----------------|--------|----------------|--------|----------------|--------------|------------------
+MB FAN1| |FAN1| |FAN5| |0.2A|
+MB FAN2| |FAN2| |FAN6| |N/A|
+MB FAN3| |FAN3| |FAN7| |N/A|
+MB FAN4| |FAN4| |FAN8| |N/A|
+
+1) First fill in the "Input Max Current" column based on the motherboard documentation
+2) Then fill in the fan max current for each FAN (that is not set to be powered from "AUX")
+3) Finally fill in 0.2A for "FanPico Current" on first row, if powering FanPico from MF FAB1 connector.
+4) Calculate "Output Max Current" by adding up the "Output 1 Current", "Output 2 Current", and "Fan Pico Current"
+5) Finally, check that Output Max Current is never higher than the Input Max current.
+
+If output max current is higher for some MB FAN input, then consider powering one of the FANs from AUX POWER or using lower power FAN, etc...
+
+### AUX POWER Input
+
 
 
 
