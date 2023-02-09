@@ -69,6 +69,30 @@ If output max current is higher for some MB FAN input, then consider powering on
 
 ### AUX POWER Input
 
+AUX POWER input has 3A fuse protecting it. So it is good idea to make sure that the planned fan configuration will not end up using more than that.
+
+Following "worksheet" could be used to calculate power usage:
+
+Connector|Max Current|Notes
+---------|-----------|-----
+FAN1||
+FAN2||
+FAN3||
+FAN4||
+FAN5||
+FAN6||
+FAN7||
+FAN8||
+FanPico||Enter "0.2A" if powering FanPico from AUX POWER (JP1 set to "AUX")
+
+1) Enter max current for each FAN connector that is configured to be powered from "AUX" (otherwise leave empty or enter zero)
+2) Calculate total current by adding up all the values on second column.
+3) Check that the result is less than 3A
+
+If result is over the max current for AUX POWER connector, consider powering some of the fans from MB FAN inputs or using fans with lower power consumption.
+
+
+
 
 
 
