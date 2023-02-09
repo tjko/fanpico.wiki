@@ -60,7 +60,7 @@ Next we'll want to install connectors.
 6) Finally, solder remaining connector legs. Note, it is recommended to solder only one leg at a time on each connector and then moving on to the next one.  As this will reduce risk of melting any of the plastic parts, that can happen if heating the connector too long...
 
 
-## 1. Installing Jumpers
+## 3. Installing Jumpers
 
 1) First we'll want to prepare (11) jumpers by inserting the jumper links to them.
 
@@ -83,6 +83,23 @@ Note! To avoid pins coming loosed push the jump in place against a hard surface:
 
 7) Solder the remaining pins.
 
+
+## 4. Install Display (0804D only)
+
+There is several options to install a OLED display moduley.
+
+1) Solder module directly on the PCB (this keep unit profile 'flat').
+
+2) Solder 4-pin female header on the PCB
+
+3) Solder 4-pin male header (right-angle or straight) and then use a 4-pin female to female jumper cable to relocate the OLED display (short distance away).
+
+
+## 5. Install headers for Pico
+
+If you decided not to mount a Pico directly on the PCB, then it is possible to install two female headers allowing plugging in a Pico w/headers.
+
+When soldering the female headers it is best to plugin headers to a Pico and then place them on the PCB to get them properly aligned.
 
 
 
