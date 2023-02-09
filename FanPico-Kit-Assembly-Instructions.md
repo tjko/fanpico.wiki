@@ -86,11 +86,11 @@ Note! To avoid pins coming loosed push the jump in place against a hard surface:
 
 ## 4. Install Display (0804D only)
 
-There is several options to install a OLED display moduley.
+There is several options to install a OLED display module:
 
 1) Solder module directly on the PCB (this keep unit profile 'flat').
 
-2) Solder 4-pin female header on the PCB:
+2) Solder 4-pin female header on the PCB (this allows easy installation/removal of the OLED module):
 
 ![IMG_7910](https://user-images.githubusercontent.com/1075726/217710385-519e3494-0b87-460a-aeb0-f47ef0c15b5f.jpeg)
 ![IMG_7911](https://user-images.githubusercontent.com/1075726/217710392-b4d15eba-620e-4254-9cf4-206af51ebfd4.jpeg)
