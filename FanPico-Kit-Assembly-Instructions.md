@@ -1,0 +1,64 @@
+This kit is rather easy to assemble, but some basic soldering skills are required (you may want to watch a video how to solder electronics and practice, before attempting to tackle this kit).
+
+# General Notes
+
+Start with the 'lowest' (height) components and work your way to more taller ones.
+
+## Tools Needed
+
+* Temperature controlled soldering iron.
+* Solder (rosin core solder, thinner the better 0.5mm/0.20inch, etc...)
+
+Optional stuff (for cleaning flux residue)
+
+* 90% isopropyl alcohol
+* soft brush (used toothbrush, etc.)
+
+
+# Assembling FanPico 0804 / 0804D
+
+Before starting check that no parts are missing.
+
+## 1. Install FanPico (surface mounting)
+
+If you decide to mount Raspberry Pi Pico permanently on the board, solder it first.
+Otherwise, if you decide to mount female headers to mount Pico, then that can be done as last step.
+
+Place Pico on the PCB and keep it aligned by using couple (3-pin) headers to temporarily hold it in place:
+![IMG_7898](https://user-images.githubusercontent.com/1075726/217704961-b8be218c-b722-49e6-bc59-5425e8c656b7.jpeg)
+
+
+NOTE! Start by soldering one corner pad only.
+
+1) Solder first corner, then check alignment (and re-adjust if necessarily by re-melting the solder and fixing the alignment).
+
+2) Next, solder second (diagonally opposite) corner, and double check alignment.
+
+3) Then remove the pin headers and solder all the remaining pads.
+
+
+## 2. Install connectors
+
+Next we'll want to install connectors.
+
+1) Place connectors (and the switch) on their places (if your kit contains different colored fan connectors use the 4 different color ones on the for "MBFAN" connectors)
+
+![IMG_7904](https://user-images.githubusercontent.com/1075726/217706015-940c7756-fcd0-43ca-a529-42c91acd0f2a.jpeg)
+
+2) Use piece of foam (or card board) to flip the PCB while keeping the loose connectors in place.
+
+![IMG_7905](https://user-images.githubusercontent.com/1075726/217706830-80867195-5728-4a29-bbfc-7c3f2d711d0f.jpeg)
+
+
+
+3) NOTE! Solder only one leg of each connector.
+
+4) Re-align each connector one by one, by remelting the solder and pushing in its place.
+
+5) After aligning all connectors, double check that everything looks good (last chance to easily fix things)
+
+6) Finally, solder remaining connector legs. Note, it is recommended to solder only one leg at a time on each connector and then moving on to the next one.  As this will reduce risk of melting any of the plastic parts, that can happen if heating the connector too long...
+
+
+
+
