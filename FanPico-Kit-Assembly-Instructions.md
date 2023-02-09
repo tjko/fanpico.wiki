@@ -77,7 +77,7 @@ Note! To avoid pins coming loosed push the jump in place against a hard surface:
 
 4) Solder one pin one each connector first.
 
-5) One jumper at a time re-melt solder and make sure jumper is aligned correctly.
+5) One jumper at a time re-melt solder and make sure jumper is fully inserted and aligned correctly.
 
 6) Double check that all jumpers are aligned neatly.
 
