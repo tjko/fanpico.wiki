@@ -30,9 +30,9 @@ Place Pico on the PCB. If not using Pico that has headers already soldered on th
 
 NOTE! Start by soldering one corner pad only.
 
-1) Solder first corner, then check alignment (and re-adjust if necessarily by re-melting the solder and fixing the alignment).
+1) Solder first corner (GP0), then check alignment (and re-adjust if necessarily by re-melting the solder and fixing the alignment).
 
-2) Next, solder second (diagonally opposite) corner, and double check alignment.
+2) Next, solder second (GP16 - diagonally opposite) corner, and double check alignment.
 
 3) Then remove the pin headers and solder all the remaining pads.
 
