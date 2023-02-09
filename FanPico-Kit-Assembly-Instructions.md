@@ -60,5 +60,29 @@ Next we'll want to install connectors.
 6) Finally, solder remaining connector legs. Note, it is recommended to solder only one leg at a time on each connector and then moving on to the next one.  As this will reduce risk of melting any of the plastic parts, that can happen if heating the connector too long...
 
 
+## 1. Installing Jumpers
+
+1) First we'll want to prepare (11) jumpers by inserting the jumper links to them.
+
+Note! To avoid pins coming loosed push the jump in place against a hard surface:
+![IMG_7902](https://user-images.githubusercontent.com/1075726/217707750-07dd9952-e025-4e33-af71-0722b316b97c.jpeg)
+
+![IMG_7903](https://user-images.githubusercontent.com/1075726/217707772-982cb0ee-fa93-47fb-b101-ce577e1d553b.jpeg)
+
+2) Next place jumpers on the PCB (optionally install 3 pin header on the Serial connector at this time as well)
+
+![IMG_7907](https://user-images.githubusercontent.com/1075726/217708162-0bf38557-77bd-40d9-989e-0bbaad5e2c82.jpeg)
+
+3) Using piece of foam (or cardboard) flip the PCB over while keeping the jumpers in place
+
+4) Solder one pin one each connector first.
+
+5) One jumper at a time re-melt solder and make sure jumper is aligned correctly.
+
+6) Double check that all jumpers are aligned neatly.
+
+7) Solder the remaining pins.
+
+
 
 
