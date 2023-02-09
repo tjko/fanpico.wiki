@@ -62,7 +62,7 @@ Next we'll want to install connectors.
 
 ## 3. Installing Jumpers
 
-1) First we'll want to prepare (11) jumpers by inserting the jumper links to them.
+1) First we'll want to prepare (11) jumpers by inserting the jumper links to them. This is not strictly necessary, but makes it easier to align the headers in the step #5.
 
 Note! To avoid pins coming loosed push the jump in place against a hard surface:
 ![IMG_7902](https://user-images.githubusercontent.com/1075726/217707750-07dd9952-e025-4e33-af71-0722b316b97c.jpeg)
