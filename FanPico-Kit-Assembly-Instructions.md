@@ -64,7 +64,7 @@ Next we'll want to install connectors.
 
 1) First we'll want to prepare (11) jumpers by inserting the jumper links to them. This is not strictly necessary, but makes it easier to align the headers in the step #5.
 
-Note! To avoid pins coming loosed push the jump in place against a hard surface:
+Note! To avoid pins coming loose, push the jumper in place against a hard surface:
 ![IMG_7902](https://user-images.githubusercontent.com/1075726/217707750-07dd9952-e025-4e33-af71-0722b316b97c.jpeg)
 
 ![IMG_7903](https://user-images.githubusercontent.com/1075726/217707772-982cb0ee-fa93-47fb-b101-ce577e1d553b.jpeg)
@@ -90,6 +90,9 @@ There is several options to install a OLED display module:
 
 1) Solder module directly on the PCB (this keep unit profile 'flat').
 
+![IMG_7914](https://user-images.githubusercontent.com/1075726/217719878-c0ecc83d-8ccd-479a-839b-3d204b670cdd.jpeg)
+
+
 2) Solder 4-pin female header on the PCB (this allows easy installation/removal of the OLED module):
 
 ![IMG_7910](https://user-images.githubusercontent.com/1075726/217710385-519e3494-0b87-460a-aeb0-f47ef0c15b5f.jpeg)
@@ -97,6 +100,9 @@ There is several options to install a OLED display module:
 
 
 3) Solder 4-pin male header (right-angle or straight) and then use a 4-pin female to female jumper cable to relocate the OLED display (short distance away).
+
+![IMG_7917](https://user-images.githubusercontent.com/1075726/217720006-ddd1e4d4-1762-4b9f-a5e8-7e3e8cac5823.jpeg)
+
 
 
 ## 5. Install headers for Pico
