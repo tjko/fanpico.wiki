@@ -99,7 +99,7 @@ There is several options to install a OLED display module:
 ![IMG_7911](https://user-images.githubusercontent.com/1075726/217710392-b4d15eba-620e-4254-9cf4-206af51ebfd4.jpeg)
 
 
-3) Solder 4-pin male header (right-angle or straight) and then use a 4-pin female to female jumper cable to relocate the OLED display (short distance away).
+3) Solder 4-pin male header (right-angle or straight) and then use a 4-pin female to female jumper cable to relocate the OLED display (a short distance away).
 
 ![IMG_7917](https://user-images.githubusercontent.com/1075726/217720006-ddd1e4d4-1762-4b9f-a5e8-7e3e8cac5823.jpeg)
 
