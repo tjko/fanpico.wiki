@@ -38,7 +38,8 @@ JP6|FAN5 Power|FAN5 Power Source selection (MB FAN1 connector / AUX POWER connec
 JP7|FAN6 Power|FAN6 Power Source selection (MB FAN2 connector / AUX POWER connector)
 JP8|FAN7 Power|FAN7 Power Source selection (MB FAN3 connector / AUX POWER connector)
 JP9|FAN8 Power|FAN8 Power Source selection (MB FAN4 connector / AUX POWER connector)
-
+JP10|SENSOR1 Type|Select between 10k ohm and 100k ohm NTC thermistor.
+JP11|SENSOR2 Type|Select between 10k ohm and 100k ohm NTC thermistor.
 
 
 # Powering FanPico
