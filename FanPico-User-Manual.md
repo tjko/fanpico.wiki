@@ -23,6 +23,23 @@ FAN7|Fan Output|
 FAN8|Fan Output|
 Serial (TTL)|Serial Console|This is for 3.3V TTL level serial connector (not RS-232!)
 SPI|I2C / SPI|Pins shared between SPI and I2C bud. Current firmware does not support SPI, but this could be used to connect I2C bus devices|
+USB|RPi Pico USB|USB Serial Console for programming and monitoring.
+
+## Jumpers
+
+Jumper|Name|Description
+------|----|-----------
+JP1|Main Power|Main Power Input selection(AUX POWER connector / MB FAN1 connector)
+JP2|FAN1 Power|FAN1 Power Source selection (MB FAN1 connector / AUX POWER connector)
+JP3|FAN2 Power|FAN2 Power Source selection (MB FAN2 connector / AUX POWER connector)
+JP5|FAN3 Power|FAN3 Power Source selection (MB FAN3 connector / AUX POWER connector)
+JP4|FAN4 Power|FAN4 Power Source selection (MB FAN4 connector / AUX POWER connector)
+JP6|FAN5 Power|FAN5 Power Source selection (MB FAN1 connector / AUX POWER connector)
+JP7|FAN6 Power|FAN6 Power Source selection (MB FAN2 connector / AUX POWER connector)
+JP8|FAN7 Power|FAN7 Power Source selection (MB FAN3 connector / AUX POWER connector)
+JP9|FAN8 Power|FAN8 Power Source selection (MB FAN4 connector / AUX POWER connector)
+
+
 
 # Powering FanPico
 
