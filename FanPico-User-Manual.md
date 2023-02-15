@@ -2,7 +2,7 @@ FanPico is a generic programmable (PWM) fan controller. Altough it was initially
 
 ![fanpico-wiki-ports](https://user-images.githubusercontent.com/1075726/217723599-95495637-656c-4298-8e1f-31f7a492cc64.png)
 
-# Connectors
+## Connectors
 
 Connector|Description|Notes
 ---------|-----------|-------
@@ -108,6 +108,38 @@ FanPico||Enter "0.2A" if powering FanPico from AUX POWER (JP1 set to "AUX")
 3) Check that the result is less than 3A
 
 If result is over the max current for AUX POWER connector, consider powering some of the fans from MB FAN inputs or using fans with lower power consumption.
+
+
+# Installation
+
+FanPico PCBs have 4 mounting holes that are grounded, so it's safe to mount it directly to a PC case using metal screws/mounts. But it is fine to use plastic mounts/screws if desired, as MBFAN connections or AUX POWER connection will connect the ground on FanPico to the computer ground.
+
+## Connections
+
+When installing FanPico following connections are typically needed:
+
+* MB FANs: One or more motherboard FAN outputs (4-pin PWM outputs) connected, to provide power and PWM signals to drive fans. NOTE, it is possible to use FanPico without using these connections if planning on controlling fans from temperature sensors or using a program/script to control fan speeds using the SCPI command set.
+* AUX POWER: If there is not enough power provided by motherboard FAN connectors (outputs), this can be used to power Fans connected to FanPico. 
+* USB: This is typically connected to motherboard USB 2.0 header for programming and monitoring purposes.
+* FANs: One or more 4-prin PWM fans connected to the FAN ports.
+
+
+# Example Installation
+
+This examples shows the process of setting up FanPico on a PC that has 5 case fans and 1 CPU fan to control all the fans.
+
+## System Specifications
+* Motherboard: ASUS Prime X570-Pro
+  - Using 4 PWM Fan outputs (all rated 1A each): "CPU_FAN", "CHA_FAN1", "CHA_FAN2", "CHA_FAN3"
+  - Using USB2.0 pin header for FanPico "console": "USB34"
+* Fans
+  - Top Exhaust: 2 x Noctua NP-14s redux 1500 PWM (0.20A)
+  - Front Intake: 2 x Scythe KF1425FD12SR-P  1200 PWM (0.12A)
+  - Rear Exhaust: 1 x Scythe KF1425FD12SR-P  1200 PWM (0.12)
+  - CPU Cooler: Noctua NF-A15 1500 PWM (0.13A)
+* Temperature Sensors
+  - Air Intake: generic 10k Ohm NTC with JST 2.5mm connector
+  - Air Exhaust: generic 10k Ohm NTC with JST 2.5mm connector
 
 
 
