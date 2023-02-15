@@ -147,6 +147,15 @@ This examples shows the process of setting up FanPico on a PC that has 5 case fa
 - Motherboard standoffs (and some M3 lock nuts for securing them)
 
 
+## Choosing Mounting location
+
+If using FanPico withouth display (or using cable to relocate display) it is often easies to install in on the "back side" of typical PC case.
+But if using it with nice OLED module it is nice to have unit visible through transparent side panel.
+
+On our example system there is plenty of "free" space beside the 5.25" drive bays. So drilling two 1/8" holes and installing brass motherboard standoffs (using M3 locknuts so they won't come loose):
+
+![mountingposts](https://user-images.githubusercontent.com/1075726/218952160-4c7f9049-2e6b-42b9-baf6-b9af27f20c76.jpeg)
+
 
 
 
