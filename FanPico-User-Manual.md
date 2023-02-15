@@ -126,7 +126,7 @@ When installing FanPico following connections are typically needed:
 
 # Example Installation
 
-This examples shows the process of setting up FanPico on a PC that has 5 case fans and 1 CPU fan to control all the fans.
+This examples shows the process of setting up FanPico on a PC that has 5 case fans and 1 CPU fan. So that FanPico is controlling all the fans.
 
 ![fanpicoinstalled1](https://user-images.githubusercontent.com/1075726/218958192-f26f1e35-1af7-46dd-ab30-a6c88e7c7ec3.jpeg)
 
