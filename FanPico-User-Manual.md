@@ -128,6 +128,9 @@ When installing FanPico following connections are typically needed:
 
 This examples shows the process of setting up FanPico on a PC that has 5 case fans and 1 CPU fan to control all the fans.
 
+![fanpicoinstalled1](https://user-images.githubusercontent.com/1075726/218958192-f26f1e35-1af7-46dd-ab30-a6c88e7c7ec3.jpeg)
+
+
 ## System Specifications
 * Motherboard: ASUS Prime X570-Pro
   - Using 4 PWM Fan outputs (all rated 1A each): "CPU_FAN", "CHA_FAN1", "CHA_FAN2", "CHA_FAN3"
@@ -154,7 +157,8 @@ But if using it with nice OLED module it is nice to have unit visible through tr
 
 On our example system there is plenty of "free" space beside the 5.25" drive bays. So drilling two 1/8" holes and installing brass motherboard standoffs (using M3 locknuts so they won't come loose):
 
-![mountingposts](https://user-images.githubusercontent.com/1075726/218952160-4c7f9049-2e6b-42b9-baf6-b9af27f20c76.jpeg)
+![mountingposts2](https://user-images.githubusercontent.com/1075726/218957557-e38247d5-4c58-4e83-b85e-2caaf82a8a8b.jpeg)
+![fanpicomounted](https://user-images.githubusercontent.com/1075726/218957645-cb82b911-13ba-4de3-9bbc-504c7254fcbf.jpeg)
 
 
 ## Cabling
