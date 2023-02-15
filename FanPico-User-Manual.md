@@ -149,12 +149,75 @@ This examples shows the process of setting up FanPico on a PC that has 5 case fa
 
 ## Choosing Mounting location
 
-If using FanPico withouth display (or using cable to relocate display) it is often easies to install in on the "back side" of typical PC case.
+If using FanPico without a display (or using cable to relocate the display) it is often easies to install in on the "back side" of typical PC case.
 But if using it with nice OLED module it is nice to have unit visible through transparent side panel.
 
 On our example system there is plenty of "free" space beside the 5.25" drive bays. So drilling two 1/8" holes and installing brass motherboard standoffs (using M3 locknuts so they won't come loose):
 
 ![mountingposts](https://user-images.githubusercontent.com/1075726/218952160-4c7f9049-2e6b-42b9-baf6-b9af27f20c76.jpeg)
+
+
+## Cabling
+
+Cabling can be tricky, since depending on FanPico mounting location and location of motherboard connectors, chassis fans, etc. usually means that large number of different cable lengths is needed.
+
+### MB FAN connections
+
+Connecting motherboard FAN (outputs) to FanPico "MB FAB" inputs to provide power and fan PWM input signals (as well as tachometer output signals back to motherboard).
+
+These connections require 4-pin Female to Female cables. These cables exist but can be hard to find. So one option is to build your own cables from scratch.  If you're comfortable crimping your own connectors, easies is to cutoff the 4-pin male connector and replace it with 4-pin female connector.  
+Another alternative is to use two "extension" cables and cutoff the 4-pin male connectors, then solder the two cables together.
+
+In this example we're running cables as follows:
+
+Motherboard Connector|FanPico Connector
+---------------------|-----------------
+CPU_FAN|MBFAN1
+CHA_FAN1|MBFAN2
+CHA_FAN2|MBFAN3
+CHA_FAN3|MBFAN4
+
+
+
+### FAN connections
+
+Connect chassis fans to "FAN" connectors on Fan Pico.
+
+This is straightforward process, simply connect fans directly (if fan's own cable is long enough) or using extension cables as needed.
+
+In this example we connect fans as follow (fans can be connected to any output):
+
+Fan Location|FanPico Connector
+------------|-----------------
+CPU Cooler|FAN1
+Rear (Exhaust) Fan|FAN2
+Front (Intake) #1|FAN5
+Front (Intake) #2|FAN6
+Top (Exhaust) #1|FAN7
+Top (Exhaust) #2|FAN8
+
+### SENSOR connections
+
+Temperature sensors can be used to monitor temperature inside the PC.
+
+In our example we decided to monitor intake air temperature and exhaust air temperature.
+
+Sensor Location|FanPico Connector
+---------------|-----------------
+Behind front intake fan|SENSOR1
+Behind rear exhaust fan|SENSOR2
+
+![temperaturesensors](https://user-images.githubusercontent.com/1075726/218956390-f592419d-e7f4-49e1-a194-8df523166fa0.jpeg)
+
+![sensorbehindfan](https://user-images.githubusercontent.com/1075726/218956561-8ad224ca-334b-4aaa-8ea2-66019edc4f6e.jpeg)
+
+
+### USB Connection
+
+USB (Console) connection is meant to be connected on one of the motherboard USB 2.0 connectors so that it is easy to configure and monitor FanPico.
+
+![usbcable](https://user-images.githubusercontent.com/1075726/218956814-f2c3abbc-ad54-41d5-9212-864015872c92.jpeg)
+
 
 
 
