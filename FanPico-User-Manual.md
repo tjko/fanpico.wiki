@@ -224,6 +224,17 @@ USB (Console) connection is meant to be connected on one of the motherboard USB 
 
 
 
+## Configuring FanPico
+
+Now we get to the fun part. Configuring FanPico to control our fans the way we like.
+
+
+### Connecting to FanPico console
+
+First we need to get connected to the console. For this any terminal emulation program will do.
+
+On Windows PuTTY is one good option. On Linux and MacOS "tio" is easy to use.
+
 
 
 
