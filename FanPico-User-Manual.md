@@ -137,9 +137,14 @@ This examples shows the process of setting up FanPico on a PC that has 5 case fa
   - Front Intake: 2 x Scythe KF1425FD12SR-P  1200 PWM (0.12A)
   - Rear Exhaust: 1 x Scythe KF1425FD12SR-P  1200 PWM (0.12)
   - CPU Cooler: Noctua NF-A15 1500 PWM (0.13A)
-* Temperature Sensors
-  - Air Intake: generic 10k Ohm NTC with JST 2.5mm connector
-  - Air Exhaust: generic 10k Ohm NTC with JST 2.5mm connector
+
+## Parts Needed
+- FanPico 0804D (or 0804)
+- Temperature Sensors: generic 10k Ohm NTC with JST 2.5mm connector (for measure temperature of air intake and exhaust)
+- PWM extension cables (4-pin female to 4-pin male)
+- PWM "motherboard" cables (4-pin female to 4-pin female)
+- Motherboard USB 2.0 header to Micro USB cable (alternatively generic motherboard USB2.0 cable to USB-A and regular Micro-USB cable works)
+- Motherboard standoffs (and some M3 lock nuts for securing them)
 
 
 
