@@ -158,7 +158,7 @@ But if using it with nice OLED module it is nice to have unit visible through tr
 On our example system there is plenty of "free" space beside the 5.25" drive bays. So drilling two 1/8" holes and installing brass motherboard standoffs (using M3 locknuts so they won't come loose):
 
 ![mountingposts2](https://user-images.githubusercontent.com/1075726/218957557-e38247d5-4c58-4e83-b85e-2caaf82a8a8b.jpeg)
-![fanpicomounted](https://user-images.githubusercontent.com/1075726/218957645-cb82b911-13ba-4de3-9bbc-504c7254fcbf.jpeg)
+![fanpicomounted2](https://user-images.githubusercontent.com/1075726/218958864-01159b1d-ec96-487d-a871-3b09c8616a6f.jpeg)
 
 
 ## Cabling
