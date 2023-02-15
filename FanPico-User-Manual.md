@@ -235,6 +235,28 @@ First we need to get connected to the console. For this any terminal emulation p
 
 On Windows PuTTY is one good option. On Linux and MacOS "tio" is easy to use.
 
+#### Using PuTTY
+
+To use PuTTY to connect to FanPico console is rather easy. Just need to know which COM port FanPico got assigned to and set baudrate to 115200.
+
+In this example FanPico got assigned "COM3" so we select COM3:
+
+![putty_config](https://user-images.githubusercontent.com/1075726/218968771-936d46c4-c9b3-4ea1-9f3e-e138dfe7561b.png)
+
+
+Additionally you may want to enable local echo and editing in under Terminal settings so you can see what when you type commands:
+
+![putty_terminalsettings](https://user-images.githubusercontent.com/1075726/218969068-d782abc3-faad-486e-ba78-a4fbcb47f36e.png)
+
+
+Next use "Connect" to open terminal emulator.
+
+Check that connection to FanPico works by sending command _*IDN?_:
+
+![putty_idn](https://user-images.githubusercontent.com/1075726/218969475-c0f015ea-ebf9-494e-a637-cd511ebf9787.png)
+
+
+
 
 
 
