@@ -320,7 +320,7 @@ Front (Intake) #2|FAN6
 Top (Exhaust) #1|FAN7
 Top (Exhaust) #2|FAN8
 
-Now we can use [CONF:FANx:NAME]() command to set names for these (Fan) outputs:
+Now we can use [CONF:FANx:NAME](https://github.com/tjko/fanpico/blob/main/commands.md#configurefanxname) command to set names for these (Fan) outputs:
 ```
 CONF:FAN1:NAME CPU Fan
 CONF:FAN2:NAME Rear Exhaust
@@ -331,3 +331,26 @@ CONF:FAN6:NAME Front Intake 2
 CONF:FAN7:NAME Top Exhaust 1
 CONF:FAN8:NAME Top Exhaust 2
 ```
+
+##### SENSOR Inputs
+
+Temperature sensors were connected as follows:
+
+Sensor Location|FanPico Connector
+---------------|-----------------
+Behind front intake fan|SENSOR1
+Behind rear exhaust fan|SENSOR2
+
+Now we can name sensors using [CONF:SENSORx:NAME](https://github.com/tjko/fanpico/blob/main/commands.md#configuresensorxname) commands.
+
+```
+CONF:SENSOR1:NAME Intake Air
+CONF:SENSOR2:NAME Exhaust Air
+CONF:SENSOR3:NAME RPi Pico
+```
+
+Now is good time to save configuration using [CONF:SAVE](https://github.com/tjko/fanpico/blob/main/commands.md#configuresave) before moving to next step:
+```
+CONF:SAVE
+```
+
