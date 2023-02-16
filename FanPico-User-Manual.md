@@ -267,6 +267,67 @@ On Linux RaspberryPi Pico usually gets device name like _/dev/ttyACM0_, while on
 <img width="697" alt="fanpico-tio" src="https://user-images.githubusercontent.com/1075726/219265167-043431ac-b05c-4f82-a745-17d2f3c0853e.png">
 
 
+### Configurations Steps
+
+After we have working connection to the device, we can start configuring it using.
+
+See [Command Reference](https://github.com/tjko/fanpico/blob/main/commands.md) for full list of available commands.
+
+#### Clear Any Existing Configuration
+
+First step should be to clear existing configuration (if any) from the device. So we start from known default  state.
+
+This can be done by issuing CONF:DEL command and then rebooting the unit by using *RST command:
+```
+CONF:DEL
+*RST
+```
+
+#### Name Inputs and Outputs
+
+Next we'll want to name our inputs and outputs.
+
+##### MBFAN Inputs
+
+In our example we had connected MBFAN inputs as follows:
+
+Motherboard Connector|FanPico Connector
+---------------------|-----------------
+CPU_FAN|MBFAN1
+CHA_FAN1|MBFAN2
+CHA_FAN2|MBFAN3
+CHA_FAN3|MBFAN4
 
 
+Now we can use [CONF:MBFANx:NAME](https://github.com/tjko/fanpico/blob/main/commands.md#configurembfanxname) command to set names for these inputs:
+```
+CONF:MBFAN1:NAME CPU Fan
+CONF:MBFAN2:NAME Chassis Fan 1
+CONF:MBFAN3:NAME Chassis Fan 2
+CONF:MBFAN4:NAME Chassis Fan 3
+```
 
+##### FAN Outputs
+
+In our example we had connected FAN outputs as follows:
+
+Fan Location|FanPico Connector
+------------|-----------------
+CPU Cooler|FAN1
+Rear (Exhaust) Fan|FAN2
+Front (Intake) #1|FAN5
+Front (Intake) #2|FAN6
+Top (Exhaust) #1|FAN7
+Top (Exhaust) #2|FAN8
+
+Now we can use [CONF:FANx:NAME]() command to set names for these (Fan) outputs:
+```
+CONF:FAN1:NAME CPU Fan
+CONF:FAN2:NAME Rear Exhaust
+CONF:FAN3:NAME unused
+CONF:FAN4:NAME unused
+CONF:FAN5:NAME Front Intake 1
+CONF:FAN6:NAME Front Intake 2
+CONF:FAN7:NAME Top Exhaust 1
+CONF:FAN8:NAME Top Exhaust 2
+```
