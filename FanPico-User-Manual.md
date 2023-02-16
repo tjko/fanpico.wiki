@@ -235,6 +235,8 @@ First we need to get connected to the console. For this any terminal emulation p
 
 On Windows PuTTY is one good option. On Linux and MacOS "tio" is easy to use.
 
+To validate that connection is working we can issue _*IDN?_ SCPI command to request instrument to identify itself.
+
 #### Using PuTTY
 
 To use PuTTY to connect to FanPico console is rather easy. Just need to know which COM port FanPico got assigned to and set baudrate to 115200.
@@ -255,6 +257,14 @@ Check that connection to FanPico works by sending command _*IDN?_:
 
 ![putty_idn](https://user-images.githubusercontent.com/1075726/218969475-c0f015ea-ebf9-494e-a637-cd511ebf9787.png)
 
+
+#### Using _tio_
+
+With _tio_ we can specify speed (baud rate) from command line along with local echo.
+
+On Linux RaspberryPi Pico usually gets device name like _/dev/ttyACM0_, while on MacOS it gets name like _/dev/cu.usbmodem83101_.
+
+<img width="697" alt="fanpico-tio" src="https://user-images.githubusercontent.com/1075726/219265167-043431ac-b05c-4f82-a745-17d2f3c0853e.png">
 
 
 
