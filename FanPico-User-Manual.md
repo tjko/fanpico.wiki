@@ -267,7 +267,7 @@ On Linux RaspberryPi Pico usually gets device name like _/dev/ttyACM0_, while on
 <img width="697" alt="fanpico-tio" src="https://user-images.githubusercontent.com/1075726/219265167-043431ac-b05c-4f82-a745-17d2f3c0853e.png">
 
 
-### Configurations Steps
+### Basic Configurations Steps
 
 After we have working connection to the device, we can start configuring it using.
 
@@ -418,4 +418,25 @@ CONF:FAN8:SOURCE MBFAN,4
 - Temperature (sensor) (SENSOR connector)
 - Set fixed fan speed at desired PWM value (0 to 100%).
 
+
+### Advanced Configuration Steps
+
+After basic configuration is done.  We'll observe the system for a while and notice that since we have 3 exhaust fans and 2 intake fans there is imbalance on the airflow.  Additionally, top exhaust fans have higher maximum RPM rating than the other case fans, so they run at faster RPMs with given PWM signal (duty cycle).
+
+Also, we notice that our motherboard simply feeds exact same speed (PWM duty cycle) signal out to all FAN connectors (case fans seem to follow 1:1 the CPU fan that appears to be tied to CPU temperature).
+
+#### Balancing Airflow
+
+Current configuration seems to result in negative air pressure inside the case causing, some air being 'sucked' in from the open ventilation holes.  We'll want balanced (or slightly positive) air pressure inside the case. So that most of the air will come in through the front air intake (and through the dust filter), and most of the air will be leaving through the exhaust fans.
+
+We can fine tune fan speeds by adjusting coefficient for the output PWM signal (duty cycle) on each FAN connector using [CONF:FANx:PWMC]() commands.
+
+After bit of experimenting we'll find that slowing down the top fans by 35% and the read exhaust fan 20% (and leaving front intake fans at default setting (100%) we'll achieve slightly positive air pressure inside the case.
+
+So we'll set the rear fan coefficient to 0.8 (80%) and top fans to 0.65 (65%):
+```
+CONF:FAN2:RPMC 0.8
+CONF:FAN7:RPMC 0.65
+CONF:FAN8:RPMC 0.65
+```
 
