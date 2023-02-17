@@ -384,4 +384,31 @@ CONF:MBFAN3:SOURCE FIXED, 500
 ```
 (above would always provide fixed "500 rpm" signal back to motherboard on MBFAN3 connector)
 
+#### Configure Fan Speed Source for each Fan
+
+Next we'll want to configure which motherboard speed (PWM) signals control which fan.
+
+Default configuration is for MBFAN1 through MBFAN4 control FAN1 through FAN4 (and FAN5 to FAN8 respectively for MBFAN2 controls FAN2 and FAN6).
+
+In our example we'll want to fans be controlled as follows:
+
+MBFAN Connector|FAN Connector
+---------------|-------------
+MBFAN1 (CPU_FAN)|FAN1 (CPU Cooler)
+MBFAN2 (CHA_FAN1)|FAN2 (Rear Exhaust)
+MBFAN3 (CHA_FAN2)|FAN5 and FAN6 (Front Intake)
+MBFAN4 (CHA_FAN3)|FAN7 and FAN8 (Top Exhaust)
+
+
+This can be configured using [CONF:FANx:SOURCE](https://github.com/tjko/fanpico/blob/main/commands.md#configurefanxsource) command.
+
+```
+CONF:FAN1:SOURCE MBFAN,1
+CONF:FAN2:SOURCE MBFAN,2
+CONF:FAN5:SOURCE MBFAN,3
+CONF:FAN6:SOURCE MBFAN,3
+CONF:FAN7:SOURCE MBFAN,4
+CONF:FAN8:SOURCE MBFAN,4 
+```
+
 
