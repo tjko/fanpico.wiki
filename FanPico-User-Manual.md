@@ -377,7 +377,7 @@ CONF:MBFAN3:SOURCE FAN,5
 CONF:MBFAN4:SOURCE FAN,7
 ```
 
-Tip it is also possible to configure static (fixed) tachometer signal, in case using passive cooling, to avoid error from Motherboard BIOS during boot by using "FIXED" source and specifying desired RPM speed as parameter.
+*Tip:* it is also possible to configure static (fixed) tachometer signal, in case using passive cooling, to avoid error from Motherboard BIOS during boot by using "FIXED" source and specifying desired RPM speed as parameter.
 For example:
 ```
 CONF:MBFAN3:SOURCE FIXED, 500
@@ -410,5 +410,12 @@ CONF:FAN6:SOURCE MBFAN,3
 CONF:FAN7:SOURCE MBFAN,4
 CONF:FAN8:SOURCE MBFAN,4 
 ```
+
+*Tip:* it is possible to configure 4 different types of "sources" for Fan speed (PWM) signal:
+
+- Motherboard PWM signal (MBFAN connector)
+- Speed of another FAN (FAN connector)
+- Temperature (sensor) (SENSOR connector)
+- Set fixed fan speed at desired PWM value (0 to 100%).
 
 
