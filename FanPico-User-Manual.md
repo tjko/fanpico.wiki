@@ -354,3 +354,34 @@ Now is good time to save configuration using [CONF:SAVE](https://github.com/tjko
 CONF:SAVE
 ```
 
+#### Configure Tachometer Feedback to Motherboard
+
+Next we want to decide tachometer (fan RPM) feedback we'll want to provide back to motherboard.
+
+Default configuration is that FAN1 to FAN4 provide (unmodfied) tachometer signal to MBFAN1 to MBFAN4 ports.
+Since we don't have anything connected to FAN3 and FAN4 we'll want to at least adjust these, otherwise moterhoard would register "0 rpm" fan speed on these connectors.
+
+Connector|Tachometer Source (RPM)
+---------|-----------------------
+MBFAN1|FAN1 (CPU Cooler)
+MBFAN2|FAN2 (Rear Exhaust)
+MBFAN3|FAN5 (Front Intake 1)
+MBFAN4|FAN7 (Top Exhaust 1)
+
+
+Above can be configured using command [CONF:MBFANx:SOURCE](https://github.com/tjko/fanpico/blob/main/commands.md#configurembfanxsource) as follows (configuring MBFAN1 and MBFAN2 is strictly not necessary since as setting for these is the default one):
+```
+CONF:MBFAN1:SOURCE FAN,1
+CONF:MBFAN2:SOURCE FAN,2
+CONF:MBFAN3:SOURCE FAN,5
+CONF:MBFAN4:SOURCE FAN,7
+```
+
+Tip it is also possible to configure static (fixed) tachometer signal, in case using passive cooling, to avoid error from Motherboard BIOS during boot by using "FIXED" source and specifying desired RPM speed as parameter.
+For example:
+```
+CONF:MBFAN3:SOURCE FIXED, 500
+```
+(above would always provide fixed "500 rpm" signal back to motherboard on MBFAN3 connector)
+
+
