@@ -457,3 +457,28 @@ CONF:FAN8:SOURCE SENSOR,2
 ```
 
 Next we'll want to define "curve" to map temperature to fan "speed" (PWM duty cycle).
+This can be done using command [CONF:SENSORx:TEMPMAP](https://github.com/tjko/fanpico/blob/main/commands.md#configuresensorxtempmap).
+
+Default temperature to PWM map is the following:
+
+x (Temperature in C)|y (Fan Duty Cycle in %)
+-|-
+20|0
+50|100
+
+
+In our case we'll want to use slightly different mapping:
+
+x (Temperature in C)|y (Fan Duty Cycle in %)
+-|-
+20|0
+25|20
+40|100
+
+Here our fans get 0% signal (depending on fan manufacture this means fan is stopped or it runs at its minimum speed) until temperature raises above 20C.  From 20C to 25C PWM signal ramps up to 20% and them from 25C to 40C it "quickly ramps up to 100% (full speed).
+
+```
+CONF:SENSOR2:TEMPMAP 20,0,25,20,40,100
+```
+
+Now all the case fans are temperature controlled, following the speed (PWM) mapping we created to set the fan speed based on the temperature reading from the temperature sensor measuring exhaust air temperature.
