@@ -431,12 +431,29 @@ Current configuration seems to result in negative air pressure inside the case c
 
 We can fine tune fan speeds by adjusting coefficient for the output PWM signal (duty cycle) on each FAN connector using [CONF:FANx:PWMC]() commands.
 
+NOTE! In this case all case fans receive same speed (PWM duty cycle) signal even when they're controlled by different motherboard connectors, since our motherboard defaults to output same speed signal always on all connectors. So we can (for now) ignore the PWM source for each fan. But in general when balancing airflow across sets of fans it is good idea to have all these fans be controlled by same speed source.
+
 After bit of experimenting we'll find that slowing down the top fans by 35% and the read exhaust fan 20% (and leaving front intake fans at default setting (100%) we'll achieve slightly positive air pressure inside the case.
 
 So we'll set the rear fan coefficient to 0.8 (80%) and top fans to 0.65 (65%):
 ```
-CONF:FAN2:RPMC 0.8
-CONF:FAN7:RPMC 0.65
-CONF:FAN8:RPMC 0.65
+CONF:FAN2:PWMC 0.8
+CONF:FAN7:PWMC 0.65
+CONF:FAN8:PWMC 0.65
 ```
 
+#### Temperature Controlled Airflow
+
+Since we have temperature sensor behind the rear exhaust fan, we'll have pretty good idea how "hot" it is inside the case (near CPU anyways). To make system hopefully more quiet and reduce annoying 'erratic' behaviour of case fans when they're linked to CPU fan speed, we'll want to use temperature as source for case fan speeds.
+
+To do this we need to set our case fans to follow the temperature sensor (SENSOR2 in our case):
+
+```
+CONF:FAN2:SOURCE SENSOR,2
+CONF:FAN5:SOURCE SENSOR,2
+CONF:FAN6:SOURCE SENSOR,2
+CONF:FAN7:SOURCE SENSOR,2
+CONF:FAN8:SOURCE SENSOR,2
+```
+
+Next we'll want to define "curve" to map temperature to fan "speed" (PWM duty cycle).
