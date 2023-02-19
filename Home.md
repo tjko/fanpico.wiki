@@ -7,3 +7,4 @@ This is the site for "official" documentation on FanPico.
 * [User Manual](FanPico-User-Manual)
 * [Command Reference](https://github.com/tjko/fanpico/blob/main/commands.md)
 * [FanPico Monitor](https://github.com/tjko/fanpico-monitor) - sample monitoring application (Python)
+* [FanPico Web Interface](FanPico-Web-Interface)
