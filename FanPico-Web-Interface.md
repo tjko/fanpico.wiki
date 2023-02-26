@@ -2,7 +2,7 @@
 
 If a [Raspberry Pi Pico W](https://www.raspberrypi.com/documentation/microcontrollers/raspberry-pi-pico.html) is installed on FanPico PCB then there is basic Web Interface available for monitoring.
 
-<img width="481" alt="fanpico-web" src="https://user-images.githubusercontent.com/1075726/219933770-fadb9045-8ba3-4ccc-93eb-2f30e0d09079.png">
+<img width="500" alt="fanpico-web" src="https://user-images.githubusercontent.com/1075726/221393141-ee6234fd-86df-4fe2-ba89-3f5a4fad3a1b.png">
 
 
 ## Configuring WiFi
