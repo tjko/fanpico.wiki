@@ -16,6 +16,20 @@ ILI9486|320x480|Not tested.
 HX8357|320480|Not tested.
 
 
+# Configure LCD Display
+
+By default I2C bus (for OLED display) TTL Serial (UART) are active. Since SPI shares pins with I2C and UART those connectors cannot be used when there is LCD Display connected to connector J18.
+
+To configure LCD Display we must activate SPI mode (this explicitly disables I2C and UART) and configure the type of LCD panel that is connected.
+
+For example to use generic ILI9341 based LCD module following:
+```
+SYS:SPI 1
+SYS:DISP lcd=ILI9341,rotate=90
+CONF:SAVE
+*RST
+```
+
 
 
 
