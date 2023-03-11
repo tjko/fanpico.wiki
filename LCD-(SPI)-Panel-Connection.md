@@ -5,19 +5,23 @@ Starting firmware version 1.4.0 Fanpico-0804D boards support SPI LCD displays vi
 
 # Supported Displays
 
-Currently only 320x240 (or 240x320) resolution displays are supported. (Support for larger resolutions shouldn't be difficult to add)
+Currently only 320x240 (or 240x320) resolution displays are supported. Larger screens should work but whole display is not used (support for larger resolutions shouldn't be difficult to add)
 
-LCD Controller (Chip)|Notes
----------------------|-----
-ILI9341|Tested ok.  ("SYS:DISP lcd=ILI9341,rotate=90")
-ILI9342|Not tested. ("SYS:DISP lcd=ILI9342")
-ST7789|Not tested. ("SYS:DISP lcd=ST7789,rotate=90")
+LCD Controller (Chip)|Resolution|Notes
+---------------------|----------|-----
+ILI9341|240x320|Tested ok.  ("SYS:DISP lcd=ILI9341,rotate=90")
+ILI9342|320x240|Not tested. ("SYS:DISP lcd=ILI9342")
+ST7789|240x320|Not tested. ("SYS:DISP lcd=ST7789,rotate=90")
+ILI9486|320x480|Not tested.
+HX8357|320480|Not tested.
+
+
 
 
 
 # SPI Display Connection
 
-NOTE! When using SPI connector OLED display connector and Serial TLL connector cannot be used as I2C/UART share same pins as the SPI on connector J18.
+NOTE! When using SPI connector, OLED display connector(s) and Serial TLL connector cannot be used at the same time, since I2C/UART share same pins as the SPI on connector J18.
 
 
 J18 Pin|LCD Panel Pin|Description
@@ -30,4 +34,9 @@ J18 Pin|LCD Panel Pin|Description
 6|GND|Ground
 7|LED / BL|Display Backlight
 8|RST|Display Reset
+
+NOTE current PCBs only have 6-pin connector (future ones are planned to include 8-pin connector). When using SPI LCD panel on current boards it may be necessary connect Vcc (pin 2) to RST and LED pins on the LCD display (unless display has built-in pull up resistors on those pins).
+
+
+![j18-connector2](https://user-images.githubusercontent.com/1075726/224468892-fb65200d-ba83-430b-a406-063a40dbc61c.jpg)
 
