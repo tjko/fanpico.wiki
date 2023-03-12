@@ -11,7 +11,7 @@ LCD Controller (Chip)|Resolution|Notes
 ---------------------|----------|-----
 ILI9341|240x320|Tested OK.  ("SYS:DISP lcd=ILI9341,rotate=90")
 ILI9342|320x240|Not tested.
-ST7789|240x320|Tested OK. ("SYS:DISP lcd=ST7789")
+ST7789|240x320|Tested OK. ("SYS:DISP lcd=ST7789,rotate=90")
 ILI9486|320x480|Not tested.
 HX8357|320480|Not tested.
 
