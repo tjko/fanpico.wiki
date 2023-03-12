@@ -1,7 +1,8 @@
 Starting firmware version 1.4.0 Fanpico-0804D boards support SPI LCD displays via J18 connector.
 
 
-![fanpico-lcd](https://user-images.githubusercontent.com/1075726/224467794-4a5c8102-40c6-4411-8a23-c39830d36bcd.jpg)
+![lcd-2inch-ips](https://user-images.githubusercontent.com/1075726/224525709-37caf85e-fcbc-4c18-804e-d584537b45b4.jpg)
+
 
 # Supported Displays
 
@@ -14,6 +15,7 @@ ILI9342|320x240|Not tested.
 ST7789|240x320|Tested OK. ("SYS:DISP lcd=ST7789,rotate=90")
 ILI9486|320x480|Not tested.
 HX8357|320480|Not tested.
+
 
 
 # Configure LCD Display
