@@ -10,10 +10,10 @@ Currently only 320x240 (or 240x320) resolution displays are supported. Larger sc
 
 LCD Controller (Chip)|Resolution|Notes
 ---------------------|----------|-----
-ILI9341|240x320|Tested OK.  ("SYS:DISP lcd=ILI9341,rotate=90")
-ILI9342|320x240|Not tested.
-ST7789|240x320|Tested OK. ("SYS:DISP lcd=ST7789,rotate=90")
-ILI9486|320x480|Not tested.
+ILI9341|240x320|Tested OK.  ("SYS:DISP lcd=ILI9341")
+ST7789|240x320|Tested OK. ("SYS:DISP lcd=ST7789")
+ILI9486|320x480|(8bit SPI mode) Not tested.
+ILI9486_RPI|320x480|(16bit SPI mode). Panels meant for Raspberry Pi GPIO header usually require 16bit SPI mode. Tested OK on a Waveshare (clone?) panel. ("SYS:DISP lcd=ILI9486_RPI")
 HX8357|320480|Not tested.
 
 
@@ -27,11 +27,27 @@ To configure LCD Display we must activate SPI mode (this explicitly disables I2C
 For example to use generic ILI9341 based LCD module following:
 ```
 SYS:SPI 1
-SYS:DISP lcd=ILI9341,rotate=90
+SYS:DISP lcd=ILI9341
 CONF:SAVE
 *RST
 ```
 
+## Configuring Additional Options
+
+Some display modules may require additional settings to work properly (to fix colors, orientation, etc).
+
+For example, it is possible to rotate screen:
+
+```
+SYS:DISP lcd=ILI9341,rotate=270
+```
+
+Or swap red and green colors if colors don't display correctly:
+```
+SYS:DISP lcd=ILI9341,swapcolors
+```
+
+See [SYS:DISP](https://github.com/tjko/fanpico/blob/main/commands.md#systemdisplay) for more details.
 
 
 
