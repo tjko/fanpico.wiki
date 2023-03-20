@@ -12,10 +12,10 @@ Currently only 320x240 (or 240x320) resolution displays are supported. Larger sc
 
 Manufacturer|Model|Resolution|Type|Notes|SYS:DISP command
 ------------|-----|----------|----|-----|----------------
-Generic|"2.8 TFT SPI 240X320 V1.2" (Red PCB)|240x320|TFT|ILI9341 Controller, common LCD module for Arduino, etc...|SYS:DISP lcd=ILI9341
-Waveshare|2inch LCD Module|240x320|IPS|ST7789V Controller|SYS:DISP lcd=ST7789
-Waveshare|3.5inch RPi LCD (A)|320x480|IPS|ILI9486 Controller|SYS:DISP lcd=ILI9486,rotate=90,swapcolors,16bit
-Waveshare|3.5inch RPi LCD (B) Rev2.0|320x480|IPS|ILI9486 Controller|SYS:DISP lcd=waveshare35bv2
+Generic|"2.8 TFT SPI 240X320 V1.2" (Red PCB)|240x320|TFT|ILI9341 Controller, common LCD module for Arduino, etc...|"SYS:DISP lcd=ILI9341"
+Waveshare|2inch LCD Module|240x320|IPS|ST7789V Controller|"SYS:DISP lcd=ST7789"
+Waveshare|3.5inch RPi LCD (A)|320x480|IPS|ILI9486 Controller|"SYS:DISP lcd=ILI9486,rotate=90,swapcolors,16bit" or "SYS:DISP lcd=waveshare35a"
+Waveshare|3.5inch RPi LCD (B) Rev2.0|320x480|IPS|ILI9486 Controller|"SYS:DISP lcd=waveshare35bv2"
 
 
 ## Supported Controllers
