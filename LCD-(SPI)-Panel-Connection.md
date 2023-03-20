@@ -8,13 +8,24 @@ Starting firmware version 1.4.0 Fanpico-0804D boards support SPI LCD displays vi
 
 Currently only 320x240 (or 240x320) resolution displays are supported. Larger screens should work but whole display is not used (support for larger resolutions shouldn't be difficult to add)
 
+## Tested Display Modules
+
+Manufacturer|Model|Resolution|Type|Notes|SYS:DISP command
+------------|-----|----------|----|-----|----------------
+Generic|"2.8 TFT SPI 240X320 V1.2" (Red PCB)|240x320|TFT|ILI9341 Controller, common LCD module for Arduino, etc...|SYS:DISP lcd=ILI9341
+Waveshare|2inch LCD Module|240x320|IPS|ST7789V Controller|SYS:DISP lcd=ST7789
+Waveshare|3.5inch RPi LCD (A)|320x480|IPS|ILI9486 Controller|SYS:DISP lcd=ILI9486,rotate=90,swapcolors,16bit
+Waveshare|3.5inch RPi LCD (B) Rev2.0|320x480|IPS|ILI9486 Controller|SYS:DISP lcd=waveshare35bv2
+
+
+## Supported Controllers
+
 LCD Controller (Chip)|Resolution|Notes
 ---------------------|----------|-----
-ILI9341|240x320|Tested OK.  ("SYS:DISP lcd=ILI9341")
-ST7789|240x320|Tested OK. ("SYS:DISP lcd=ST7789")
-ILI9486|320x480|(8bit SPI mode) Not tested.
-ILI9486_RPI|320x480|(16bit SPI mode). Panels meant for Raspberry Pi GPIO header usually require 16bit SPI mode. Tested OK on a Waveshare (clone?) panel. ("SYS:DISP lcd=ILI9486_RPI")
-HX8357|320480|Not tested.
+ILI9341|240x320|Tested OK.
+ST7789|240x320|Tested OK.
+ILI9486|320x480|RPi modules usually need option "16bit" to work.
+HX8357|320x480|Not tested.
 
 
 
