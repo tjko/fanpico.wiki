@@ -1,7 +1,13 @@
 Starting firmware version 1.4.0 Fanpico-0804D boards support SPI LCD displays via J18 connector.
 
+320x240 resolution:
 
-![lcd-2inch-ips](https://user-images.githubusercontent.com/1075726/224525709-37caf85e-fcbc-4c18-804e-d584537b45b4.jpg)
+[![theme-default-320x240-small](https://user-images.githubusercontent.com/1075726/227104140-1f813a4b-5402-418e-9a06-11a4e2a5cb95.jpg)](https://github.com/tjko/fanpico/blob/main/images/theme-default-320x240.jpg?raw=true)
+
+480x320 resolution:
+
+[![theme-default-480x320-small](https://user-images.githubusercontent.com/1075726/227104317-dbbe06e2-24d0-4c85-912c-b2a8967d6ec7.png)](https://github.com/tjko/fanpico/blob/main/images/theme-default-480x320.jpg?raw=true)
+
 
 
 # Supported Displays
