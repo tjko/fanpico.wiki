@@ -12,7 +12,7 @@ Starting firmware version 1.4.0 Fanpico-0804D boards support SPI LCD displays vi
 
 # Supported Displays
 
-Currently only 320x240 (or 240x320) resolution displays are supported. Larger screens should work but whole display is not used (support for larger resolutions shouldn't be difficult to add)
+Currently only 320x240 and 480x320 resolution displays are supported. Larger screens should work but whole display is not used (support for larger resolutions shouldn't be difficult to add)
 
 ## Tested Display Modules
 
