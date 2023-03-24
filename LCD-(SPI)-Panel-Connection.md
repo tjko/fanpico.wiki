@@ -1,5 +1,7 @@
 Starting firmware version 1.4.0 Fanpico-0804D boards support SPI LCD displays via J18 connector.
 
+Currently there is just  "default" theme, however we are hoping for user contributions for new themes to be included in future firmware releases. See ["Creating Custom LCD Themes"](../Creating-Custom-(LCD)-Themes) for information on how to create your own theme.
+
 320x240 resolution:
 
 [![theme-default-320x240-small](https://user-images.githubusercontent.com/1075726/227104140-1f813a4b-5402-418e-9a06-11a4e2a5cb95.jpg)](https://github.com/tjko/fanpico/blob/main/images/theme-default-320x240.jpg?raw=true)
