@@ -10,4 +10,4 @@ This is the site for "official" documentation on FanPico.
 * [FanPico Web Interface](FanPico-Web-Interface)
 * [OLED (I2C) Panel Support](OLED-(I2C)-Display-Support)
 * [LCD (SPI) Panel Support](LCD-(SPI)-Panel-Connection)
-* [Custom Themes](Creating-Custom-(LCD)-Themes)
+* [Creating Custom (LCD) Themes](Creating-Custom-(LCD)-Themes)
