@@ -13,7 +13,7 @@ For each field to be displayed on the screen following attributes are needed:
 - Background color (RGB565 value)
 - Font type (FONT_6x8, FONT_8x8, FONT_12x16, FONT_16x16, FONT_16x32)
 
-Examples of the theme descriptions can be found in (.h files) under directory src/themes/
+Examples of the theme descriptions can be found in (.h files) under directory: [src/themes/](https://github.com/tjko/fanpico/tree/main/src/themes)
 
 ## Background Image
 
@@ -33,6 +33,61 @@ Here are the current default theme backgrounds (themes are different between 320
 
 
 
+# Creating a Custom Theme
+
+To create a custom theme, it may be best to start from an existing theme like the "default" theme.
+
+## Create header files for the theme
+
+First make copies of the default theme header files:
+
+```
+$ cd src/themes
+$ cp default-320x240.h custom-320x240.h
+$ cp default-480x320.h custom-480x320.h
+```
+
+Next edit the .h files and replace all occurrence of "__default__" with "__custom__".
+
+## Create background images:
+
+Next create background images for the theme and place them in the same directory (src/themes):
+```
+custom-320x240.bmp
+custom-480x320.bmp
+```
+
+Files should be either 4bit (16 color) or 8bit (256 color) Windows BitMap (.bmp) files.
+
+
+## Compile Firmware With The Custom Theme
+
+Next we need to set compile option _FANPICO_CUSTOM_THEME=1_ to include our custom theme in the firmware.
+
+We compile firmware as normal except we add _DFANPICO_CUSTOM_THEME_ option to parameters for cmake command:
+```
+$ mkdir build
+$ cd build
+$ cmake -DFANPICO_BOARD=0804D -DPICO_BOARD=pico_w -DFANPICO_CUSTOM_THEME=1 ..
+$ make -j
+```
+
+## Activating Custom Theme
+
+After firmware with custom theme is installed on a FanPico unit, it can be enabled using [SYS:DISP:THEME](https://github.com/tjko/fanpico/blob/main/commands.md#systemdisplaytheme) command.
+
+For example:
+```
+SYS:DISP:THEME custom
+CONF:SAVE
+*RST
+```
+
+# Contributing Themes to FanPico
+
+FanPico is desperately in need of more themes (and/or updated default themes). If you create a theme, please consider submitting it to FanPico so it can be included in the default firmware release.
+
+Please Note that themes that contain copyrighted images (or trademarked logos, etc.) probably cannot be included in the standard firmware releases (unless there is written permission from the copyright holder, etc...)
 
 
 
