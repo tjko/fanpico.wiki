@@ -87,7 +87,7 @@ CONF:SAVE
 
 It may be helpful to use your favorite graphics editor to design the background image, and then export it at the desired resolution (as PNG, etc) and then convert down to BMP image (when converting PNG to BMP make sure to use custom palette to avoid dithering if possible...)
 
-Default Theme was first designed in Inkscape, by placing placeholders or the data fields on separate layer so its easy toggle those on/off to validate layout is correct.  Theme was then exported from Inkscape to .png image that was then converted to indexed 256 color image that was saved as BMP.
+Default Theme was first designed in Inkscape, by placing placeholders for the data fields on separate layer so its easy toggle those on/off to validate layout is correct.  Theme was then exported from Inkscape to .png image that was then converted to indexed 256 color image that was saved as BMP.
 
 Inkscape (SVG) files can be found under: [src/themes/](https://github.com/tjko/fanpico/tree/main/src/themes)
 
