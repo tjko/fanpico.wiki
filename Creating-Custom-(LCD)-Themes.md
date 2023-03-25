@@ -47,7 +47,7 @@ $ cp default-320x240.h custom-320x240.h
 $ cp default-480x320.h custom-480x320.h
 ```
 
-Next edit the .h files and replace all occurrence of ```__default__``` with ```__custom__```
+Next edit the .h files and replace all occurrence of ```_default_``` with ```_custom_```
 
 ## Create background images:
 
