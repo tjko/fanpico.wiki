@@ -91,5 +91,8 @@ J18 Pin|LCD Panel Pin|Description
 NOTE current PCBs only have 6-pin connector (future ones are planned to include 8-pin connector). When using SPI LCD panel on current boards it may be necessary connect Vcc (pin 2) to RST and LED pins on the LCD display (unless display has built-in pull up resistors on those pins).
 
 
-![j18-connector2](https://user-images.githubusercontent.com/1075726/224468892-fb65200d-ba83-430b-a406-063a40dbc61c.jpg)
+
+<img width="315" alt="lcdspiconnector" src="https://user-images.githubusercontent.com/1075726/229329315-5f58fbbc-507a-44a9-8ba6-8267eb5eacc1.png">
+
+
 
