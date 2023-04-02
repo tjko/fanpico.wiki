@@ -83,8 +83,10 @@ J18 Pin|LCD Panel Pin|Description
 4|MOSI|SPI Microcontroller Out Serial In pin
 5|CS|SPI Chip Select
 6|GND|Ground
-7|LED / BL|Display Backlight
-8|RST|Display Reset
+7|RST|Display Reset
+8|LED / BL|Display Backlight
+9|5V|5V power
+10|GND|Ground
 
 NOTE current PCBs only have 6-pin connector (future ones are planned to include 8-pin connector). When using SPI LCD panel on current boards it may be necessary connect Vcc (pin 2) to RST and LED pins on the LCD display (unless display has built-in pull up resistors on those pins).
 
