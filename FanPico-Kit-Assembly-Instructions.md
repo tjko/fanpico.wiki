@@ -19,7 +19,7 @@ Optional stuff (for cleaning flux residue)
 
 Before starting check that no parts are missing.
 
-## 1. Install FanPico (surface mounting)
+## 1. Install Pico / Pico W module (surface mounting)
 
 If you decide to mount Raspberry Pi Pico permanently on the board, start by soldering it first.
 Otherwise, if you decide to mount female headers to mount Pico, then that can be done as last step.
