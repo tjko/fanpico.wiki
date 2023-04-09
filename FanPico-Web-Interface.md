@@ -10,7 +10,7 @@ If a [Raspberry Pi Pico W](https://www.raspberrypi.com/documentation/microcontro
 To join FanPico into a WiFi network, configure network SSID and passphrase:
 
 ```
-SYS:WIFI:SSD mynetwork
+SYS:WIFI:SSID mynetwork
 SYS:WIFI:PASS mypassword
 ```
 
