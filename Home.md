@@ -11,3 +11,8 @@ This is the site for "official" documentation on FanPico.
 * [OLED (I2C) Panel Support](OLED-(I2C)-Display-Support)
 * [LCD (SPI) Panel Support](LCD-(SPI)-Panel-Connection)
 * [Creating Custom (LCD) Themes](Creating-Custom-(LCD)-Themes)
+
+
+## References
+
+* [4-Wire Pulse Width Modulation (PWM) Controlled Fans Specification (Intel)](https://www.intel.com/content/dam/support/us/en/documents/intel-nuc/intel-4wire-pwm-fans-specs.pdf)
