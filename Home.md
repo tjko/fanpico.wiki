@@ -16,3 +16,4 @@ This is the site for "official" documentation on FanPico.
 ## References
 
 * [4-Wire Pulse Width Modulation (PWM) Controlled Fans Specification (Intel)](https://www.intel.com/content/dam/support/us/en/documents/intel-nuc/intel-4wire-pwm-fans-specs.pdf)
+* [Noctua PWM specifications white paper](https://noctua.at/pub/media/wysiwyg/Noctua_PWM_specifications_white_paper.pdf)
