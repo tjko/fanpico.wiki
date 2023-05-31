@@ -48,6 +48,8 @@ FanPico (unit itself) can be powered from the first motherboard fan input (MB FA
 
 Use jumper JP1 (Main Power) to select the power source.
 
+NOTE! If powering FanPico only from AUX connector, make sure this connector is set to AUX position, otherwise board doesnt have 5V power and fan speed control will not work.
+
 ## Power Consumption
 
 FanPico typically consumes under 100mA from 12V Input. Power consumption can wary significantly depending on if using Pico or Pico W (WiFi can use significant amount of power) and if using OLED module or not.
