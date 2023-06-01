@@ -42,6 +42,41 @@ JP10|SENSOR1 Type|Select between 10k ohm and 100k ohm NTC thermistor.
 JP11|SENSOR2 Type|Select between 10k ohm and 100k ohm NTC thermistor.
 
 
+## LED Indicator Lights
+
+LED|Name|Description
+-------|----|------
+D2|12V (AUX)|Indicator of 12V power input from AUX connector.
+D4|5V|Indicator for internal 5V power rail.
+D5|3.3V|Indicator for (Pico) 3.3V power.
+D6|USB Power|Indicator for USB 5V power input.
+D7|MB FAN1|Indicator for 12V power input from MB FAN1
+D11|MB FAN2|Indicator for 12V power input from MB FAN2
+D19|MB FAN3|Indicator for 12V power input from MB FAN3
+D15|MB FAN4|Indicator for 12V power input from MB FAN4
+D8|FAN1|Indicator for 12V power output on FAN1
+D12|FAN2|Indicator for 12V power output on FAN2
+D20|FAN3|Indicator for 12V power output on FAN3
+D16|FAN4|Indicator for 12V power output on FAN4
+D23|FAN5|Indicator for 12V power output on FAN5
+D26|FAN6|Indicator for 12V power output on FAN6
+D29|FAN7|Indicator for 12V power output on FAN7
+D32|FAN8|Indicator for 12V power output on FAN8
+
+## Test Points
+
+Test Point|Name|Description
+------|------|------
+TP1|12V AUX|12V Input from AUX
+TP2|5V AUX|5V Input from AUX (Not used)
+TP3|5V|Internal 5V Power rail
+TP4|3.3V|Internal (Pico generated) 3.3V Power rail
+TP5|USB Power|USB Power Input (5V)
+TP6|MB FAN1|MB FAN1 12V input
+TP7|MB FAN2|MB FAN2 12V input
+TP8|MB FAN3|MB FAN3 12V input
+TP9|MB FAN4|MB FAN4 12V input
+
 # Powering FanPico
 
 FanPico (unit itself) can be powered from the first motherboard fan input (MB FAN1) or alternatively from the Auxiliary ("Floppy") power connector (AUX POWER).
