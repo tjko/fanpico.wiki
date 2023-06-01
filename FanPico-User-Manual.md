@@ -81,9 +81,9 @@ TP9|MB FAN4|MB FAN4 12V input
 
 FanPico (unit itself) can be powered from the first motherboard fan input (MB FAN1) or alternatively from the Auxiliary ("Floppy") power connector (AUX POWER).
 
-Use jumper JP1 (Main Power) to select the power source.
+Use jumper JP1 (Main Power) to select the power source. Make sure to check that "5V" LED (D4) is lit, indicating that JP1 is set correctly.
 
-NOTE! If powering FanPico only from AUX connector, make sure this connector is set to AUX position, otherwise board doesnt have 5V power and fan speed control will not work.
+NOTE! If powering FanPico only from AUX connector, make sure this connector is set to AUX position, otherwise board doesn't have 5V power and fan speed control will not work.
 
 ## Power Consumption
 
