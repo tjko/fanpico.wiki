@@ -55,7 +55,7 @@ CONF:SAVE
 
 Some display modules may require additional settings to work properly (to fix colors, orientation, etc).
 
-For example, it is possible to rotate screen:
+For example, it is possible to rotate screen (default rotation is "90" so to flip screen upside down use "270"):
 
 ```
 SYS:DISP lcd=ILI9341,rotate=270
