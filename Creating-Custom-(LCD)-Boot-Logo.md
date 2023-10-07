@@ -41,4 +41,13 @@ $ cmake -DFANPICO_BOARD=0804D -DPICO_BOARD=pico_w -DFANPICO_CUSTOM_LOGO=1 ..
 $ make -j
 ```
 
+## Activating Custom Logo
 
+After firmware with custom logo is installed on a FanPco unit, it can be enabled using [SYS:DISP:LOGO](https://github.com/tjko/fanpico/blob/main/commands.md#systemdisplaylogo) command.
+
+For example:
+```
+SYS:DISP:LOGO custom
+CONF:SAVE
+*RST
+```
