@@ -11,6 +11,7 @@ This is the site for "official" documentation on FanPico.
 * [OLED (I2C) Panel Support](OLED-(I2C)-Display-Support)
 * [LCD (SPI) Panel Support](LCD-(SPI)-Panel-Connection)
 * [Creating Custom (LCD) Themes](Creating-Custom-(LCD)-Themes)
+* [Creating Custom (LCD) Boot Logo](Creating-Custom-(LCD)-Boot-Logo)
 
 
 ## References
