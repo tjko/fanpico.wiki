@@ -17,15 +17,28 @@ Image must be a 8-bit BMP (Windows Bitmap) file (ideally with RLE compression to
 
 # Creating Custom Boot Logo
 
-To create a custom boot logo, a new logo with suitable size as 4bit (16 color) or 8bit (256 color) Windows Bitmap (.bmp) imager is needed.
+To create a custom boot logo, a new logo with suitable size as 4bit (16 color) or 8bit (256 color) Windows Bitmap (.bmp) image is needed.
 
-To RLE compress such image following tool can be used: [rlec](https://github.com/fabvalaaah/rlec)
+One way to add RLE compression to a BMP file is to use: [rlec](https://github.com/fabvalaaah/rlec)
 
-Next copy the new logo in _src/themes_ directory as:
+Next copy the new logo in _src/logos/_ directory as:
 ```
 custom.bmp
 ```
 
+## Update Header File for the Logo
+
+Next update _src/logos/custom.h_ with image width and height (in pixels).
+
+For example if the logo image is 200x130 pixels update _custom.h_ as follows:
+```
+const display_logo_t custom_lcd_logo_entry = {
+	"custom",
+	200,
+	130,
+	fanpico_custom_lcd_logo_bmp
+};
+```
 
 ## Compile Firmware With The Custom Logo
 
