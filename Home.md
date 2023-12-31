@@ -8,6 +8,7 @@ This is the site for "official" documentation on FanPico.
 * [Command Reference](https://github.com/tjko/fanpico/blob/main/commands.md)
 * [FanPico Monitor](https://github.com/tjko/fanpico-monitor) - sample monitoring application (Python)
 * [FanPico Web Interface](FanPico-Web-Interface) - WiFi Network Setup
+* [MQTT Client Tutorial](FanPico-MQTT-Tutorial)
 * [OLED (I2C) Panel Support](OLED-(I2C)-Display-Support)
 * [LCD (SPI) Panel Support](LCD-(SPI)-Panel-Connection)
 * [Creating Custom (LCD) Themes](Creating-Custom-(LCD)-Themes)
