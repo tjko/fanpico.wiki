@@ -18,10 +18,12 @@ First, head to [io.adafruit.com](https://io.adafruit.com/) and sign up for a fre
 ### Obtain MQTT Credentials
 
 Next, we need to obtain MQTT login and password so that FanPico can connect to MQTT broker.
-<img width="1377" alt="Screenshot 2023-12-30 at 19 12 24" src="https://github.com/tjko/fanpico/assets/1075726/9e2bfb0b-4490-4ff7-9ad2-6402d65accbe">
+
+<img width="1377" alt="adafruit_menubar" src="https://github.com/tjko/fanpico/assets/1075726/9e2bfb0b-4490-4ff7-9ad2-6402d65accbe">
 
 Click the yellow key icon on the tool bar to obtain "IO Key".  Username is your adafruit user ID and the "active key" is the password you need.
-<img width="687" alt="adafruid_iokey" src="https://github.com/tjko/fanpico/assets/1075726/f8278405-3efd-41a5-98b2-8427b5c83d76">
+
+<img width="687" alt="adafruit_iokey" src="https://github.com/tjko/fanpico/assets/1075726/f8278405-3efd-41a5-98b2-8427b5c83d76">
 
 
 ### Configure MQTT Server and Credentials
@@ -78,6 +80,7 @@ sending commands to FanPico.
 
 ```
 SYS:MQTT:TOPIC:STATUS username/feeds/fanpico_status
+SYS:MQTT:INT:STATUS 600
 SYS:MQTT:TOPIC:COMMAND username/feeds/fanpico_cmd
 SYS:MQTT:TOPIC:RESPONSE username/feeds/fanpico_response
 ```
