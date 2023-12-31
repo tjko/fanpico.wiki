@@ -101,3 +101,11 @@ After few minutes, we should start seeing data in the *Feeds* section in io.adaf
 <img width="1034" alt="Screenshot 2023-12-30 at 20 48 23" src="https://github.com/tjko/fanpico/assets/1075726/8357449f-b03f-43a2-9341-bb65ed9d4b6a">
 
 
+### Create DashBoard
+
+After we have data feeding into adafruit.io, we can create dashboards from our data.
+
+For example, here is simple dashboard that uses the motherboard (MBFAN1) PWM signal to display a gauge and two line graphs
+for FAN RPM signals and the Temperature signals:
+
+<img width="1324" alt="adafruid_dashboard" src="https://github.com/tjko/fanpico/assets/1075726/fc39afa6-01f5-4723-8402-80f35649fc9d">
