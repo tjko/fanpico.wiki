@@ -155,6 +155,6 @@ Go to the "fanpico_response" feed:
 <img width="830" alt="response feed" src="https://github.com/tjko/fanpico/assets/1075726/cc2118e3-2621-4d5e-9f18-4262d6a4ee8b">
 
 
-Check latest response:
+Check latest response by clicking the "View" link:
 
 <img width="807" alt="response message" src="https://github.com/tjko/fanpico/assets/1075726/90b89da1-55f7-4b3c-9f1e-5d3b461e4be3">
