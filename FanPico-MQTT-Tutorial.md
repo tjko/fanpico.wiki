@@ -94,4 +94,10 @@ CONF:SAVE
 *RST
 ```
 
+### Check Feeds
+
+After few minutes, we should start seeing data in the *Feeds* section in io.adafruit.com web interface:
+
+<img width="1034" alt="Screenshot 2023-12-30 at 20 48 23" src="https://github.com/tjko/fanpico/assets/1075726/8357449f-b03f-43a2-9341-bb65ed9d4b6a">
+
 
