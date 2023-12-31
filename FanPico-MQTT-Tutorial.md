@@ -121,7 +121,7 @@ for FAN RPM signals and the Temperature signals:
 ### Sending Commands
 
 When *command* topic is configured on FanPico, it will subscribe to that topic and wait for commands.
-By default only "WRITE" commands are allowed, but if ```SYS:MQTT:SCPI ON`` has been issued then any SCPI commands will be accepted.
+By default only "WRITE" commands are allowed, but if ```SYS:MQTT:SCPI ON``` has been issued then any SCPI commands will be accepted.
 
 #### Create Command Topic
 
@@ -131,5 +131,17 @@ Go to "Feeds" menu and click "New Feed" button to create the command topic (feed
 
 Create feed with the command topic name ("fanpico_cmd"):
 
-<img width="606" alt="Screenshot 2023-12-30 at 21 21 09" src="https://github.com/tjko/fanpico/assets/1075726/5084b614-0648-48cd-9be3-1510411ab141">
+<img width="606" alt="create feed" src="https://github.com/tjko/fanpico/assets/1075726/5084b614-0648-48cd-9be3-1510411ab141">
 
+#### Send Command
+After command feed (topic) has been created go to the feed by clicking it in the list of feeds under "Feeds" menu.
+
+Use the "Add Data" button to send commands:
+
+<img width="832" alt="add data" src="https://github.com/tjko/fanpico/assets/1075726/d0794935-48c1-493c-aac9-46fedbf4d34d">
+
+As a test we can update virtual sensor temperature using "WRITE:VSENSOR 42.0":
+
+<img width="618" alt="send command" src="https://github.com/tjko/fanpico/assets/1075726/d8d309ca-8bd3-4631-b415-461847789112">
+
+#### Check Command Result
