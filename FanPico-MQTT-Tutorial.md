@@ -9,6 +9,8 @@ There is also support to subscribe a "command" topic to receive commands.
 
 This is short tutorial on setting up FanPico to work with Adafruit MQTT Server (io.adafruit.com).
 
+<img width="832" alt="Screenshot 2023-12-30 at 21 05 32" src="https://github.com/tjko/fanpico/assets/1075726/1f2148df-20b0-4653-b9a9-3650ba72b381">
+
 
 ### Create (free) Adafruit account
 
