@@ -9,7 +9,7 @@ There is also support to subscribe a "command" topic to receive commands.
 
 This is short tutorial on setting up FanPico to work with Adafruit MQTT Server (io.adafruit.com).
 
-<img width="832" alt="Screenshot 2023-12-30 at 21 05 32" src="https://github.com/tjko/fanpico/assets/1075726/1f2148df-20b0-4653-b9a9-3650ba72b381">
+<img width="832" alt="dashboard_sample" src="https://github.com/tjko/fanpico/assets/1075726/1f2148df-20b0-4653-b9a9-3650ba72b381">
 
 
 ### Create (free) Adafruit account
@@ -100,14 +100,36 @@ CONF:SAVE
 
 After few minutes, we should start seeing data in the *Feeds* section in io.adafruit.com web interface:
 
-<img width="1034" alt="Screenshot 2023-12-30 at 20 48 23" src="https://github.com/tjko/fanpico/assets/1075726/8357449f-b03f-43a2-9341-bb65ed9d4b6a">
+<img width="1034" alt="feeds" src="https://github.com/tjko/fanpico/assets/1075726/8357449f-b03f-43a2-9341-bb65ed9d4b6a">
 
 
-### Create DashBoard
+### Create a DashBoard
 
 After we have data feeding into adafruit.io, we can create dashboards from our data.
+
+Under Dashboards menu, click "New Dashboard" button:
+
+<img width="197" alt="new dashboard" src="https://github.com/tjko/fanpico/assets/1075726/465fe349-d60b-4a0b-8b51-0bbbd712ad3c">
+
 
 For example, here is simple dashboard that uses the motherboard (MBFAN1) PWM signal to display a gauge and two line graphs
 for FAN RPM signals and the Temperature signals:
 
-<img width="1324" alt="adafruid_dashboard" src="https://github.com/tjko/fanpico/assets/1075726/fc39afa6-01f5-4723-8402-80f35649fc9d">
+<img width="1324" alt="fanpico_dashboard" src="https://github.com/tjko/fanpico/assets/1075726/fc39afa6-01f5-4723-8402-80f35649fc9d">
+
+
+### Sending Commands
+
+When *command* topic is configured on FanPico, it will subscribe to that topic and wait for commands.
+By default only "WRITE" commands are allowed, but if ```SYS:MQTT:SCPI ON`` has been issued then any SCPI commands will be accepted.
+
+#### Create Command Topic
+
+Go to "Feeds" menu and click "New Feed" button to create the command topic (feed):
+
+<img width="999" alt="new feed" src="https://github.com/tjko/fanpico/assets/1075726/1de5fd6e-8948-4d2c-b16f-984186d1a487">
+
+Create feed with the command topic name ("fanpico_cmd"):
+
+<img width="606" alt="Screenshot 2023-12-30 at 21 21 09" src="https://github.com/tjko/fanpico/assets/1075726/5084b614-0648-48cd-9be3-1510411ab141">
+
