@@ -133,6 +133,7 @@ Create feed with the command topic name ("fanpico_cmd"):
 
 <img width="606" alt="create feed" src="https://github.com/tjko/fanpico/assets/1075726/5084b614-0648-48cd-9be3-1510411ab141">
 
+
 #### Send Command
 After command feed (topic) has been created go to the feed by clicking it in the list of feeds under "Feeds" menu.
 
@@ -144,4 +145,16 @@ As a test we can update virtual sensor temperature using "WRITE:VSENSOR 42.0":
 
 <img width="618" alt="send command" src="https://github.com/tjko/fanpico/assets/1075726/d8d309ca-8bd3-4631-b415-461847789112">
 
+
 #### Check Command Result
+
+Since we earlier configured a "response topic", FanPico will send responses to commands it receives. (If no response topic is configured then unit won't respond to commands, but will still execute them if they're allowed).
+
+Go to the "fanpico_response" feed:
+
+<img width="830" alt="response feed" src="https://github.com/tjko/fanpico/assets/1075726/cc2118e3-2621-4d5e-9f18-4262d6a4ee8b">
+
+
+Check latest response:
+
+<img width="807" alt="response message" src="https://github.com/tjko/fanpico/assets/1075726/90b89da1-55f7-4b3c-9f1e-5d3b461e4be3">
