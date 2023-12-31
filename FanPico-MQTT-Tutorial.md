@@ -8,6 +8,8 @@ There is also support to subscribe a "command" topic to receive commands.
 ## FanPico MQTT Client with adafruit.io
 
 This is short tutorial on setting up FanPico to work with Adafruit MQTT Server (io.adafruit.com).
+This covers configuring FanPico to connect to Adafruit MQTT broker and to send periodic status updates and then creating
+a simple dashboard from the data.
 
 <img width="828" alt="dashboard sample" src="https://github.com/tjko/fanpico/assets/1075726/e86cb9e2-51e0-49a7-afac-1d672715c7b7">
 
