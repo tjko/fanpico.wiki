@@ -2,6 +2,7 @@ Welcome to the [FanPico](https://github.com/tjko/fanpico) wiki!
 
 This is the site for "official" documentation on FanPico.
 
+![fanpico12c-smaller800](https://github.com/tjko/fanpico/assets/1075726/0439fa6f-84c9-417f-bbe8-46be46d35dbe)
 
 * [Assembly Instructions](FanPico-Kit-Assembly-Instructions)
 * [User Manual](FanPico-User-Manual)
