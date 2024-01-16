@@ -147,6 +147,35 @@ FanPico||Enter "0.2A" if powering FanPico from AUX POWER (JP1 set to "AUX")
 If result is over the max current for AUX POWER connector, consider powering some of the fans from MB FAN inputs or using fans with lower power consumption.
 
 
+# Firmware Installation
+
+Latest pre-compiled firmware image can be found here: [Releases](https://github.com/tjko/fanpico/releases)
+
+### Installing firmware image
+Firmware can be installed via the built-in UF2 bootloader on the Raspberry Pi Pico or using the debug header with Picoprobe, etc...
+
+#### Selecting Right Firmware to use
+Each release (zip file) contains multiple different firmware files.
+Make sure to select firmware for the board you're using and for the pico model ("pico_w" if using Pico W).
+
+Firmware file names have format: fanpico-<board_model>-<pico_model>.uf2
+```
+fanpico-0804-pico.uf2
+fanpico-0804-pico_w.uf2
+fanpico-0804D-pico.uf2
+fanpico-0804D-pico_w.uf2
+```
+
+#### Installing New Firmware
+Firmware upgrade steps:
+* Connect Pico to a computer using Micro USB cable.
+* Boot Pico into UF2 bootloader. This can be done in two ways:
+  1)  Press and hold ```BOOTSEL``` button and then press and release ```RESET``` button.
+  2)  Issue command: SYS:UPGRADE
+* Copy firmware file to the USB mass storage device that appears.
+* As soon as firmware copy is complete, Pico will reboot and run the fanpico firmware.
+
+
 # Installation
 
 FanPico PCBs have 4 mounting holes that are grounded, so it's safe to mount it directly to a PC case using metal screws/mounts. But it is fine to use plastic mounts/screws if desired, as MBFAN connections or AUX POWER connection will connect the ground on FanPico to the computer ground.
