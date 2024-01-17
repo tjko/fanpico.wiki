@@ -558,3 +558,16 @@ See [FanPico Web Interface](../FanPico-Web-Interface) wiki page for details on c
 
 If planning on using MQTT see: [FanPico MQTT Client Configuration](../FanPico-MQTT-Tutorial)
 
+
+### Saving Configuration
+
+After updating configuration it must be saved, otherwise any changes to configuration will be lost when unit is reset.
+
+To save current (running) configuration into Pico flash memory use ```CONF:SAVE```:
+
+```
+CONF:SAVE
+```
+
+
+``
