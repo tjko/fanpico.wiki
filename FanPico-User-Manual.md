@@ -288,6 +288,7 @@ USB (Console) connection is meant to be connected on one of the motherboard USB 
 
 ![usbcable](https://user-images.githubusercontent.com/1075726/218956814-f2c3abbc-ad54-41d5-9212-864015872c92.jpeg)
 
+NOTE, if using USB port that is "always on", then FanPico can be used to monitor system temperatures even when system is off.
 
 
 ## Configuring FanPico
@@ -569,5 +570,3 @@ To save current (running) configuration into Pico flash memory use ```CONF:SAVE`
 CONF:SAVE
 ```
 
-
-``
