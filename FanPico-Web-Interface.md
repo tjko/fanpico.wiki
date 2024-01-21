@@ -181,3 +181,78 @@ $ curl http://192.168.1.200/status.json
 ```
 
 
+## TLS/SSL Configuration
+
+There is limited TLS support starting firmware v1.6.0.  In general, TLS on MQTT Client works fine. But enabling HTTPS support on the Web interface is rather slow (This would seem to be limitation due to relatively low CPU clock speed on RP2040).
+
+
+### Generating Test TLS Certificate
+
+This is short example on generating test (dummy) TLS certificate to test with.
+
+#### Generate Private Key
+
+First we need to generate private key.
+
+```
+$ openssl genrsa 2048 > key.pem
+```
+
+#### Generate Self-Signed Certificate
+
+First, we need to generate CSR (Certificate Signing Request):
+```
+$ openssl req -new -key key.pem -out csr.pem -subj "/CN=fanpico.mydomain.com"
+```
+
+
+Next we create self-signed certificate using the private key and the certificate request:
+```
+$ openssl req -x509 -days 3650 -key key.pem -in csr.pem -out cert.pem -addext "subjectAltName=DNS:fanpico.mydomain.com"
+```
+
+
+#### Install Certificate
+
+Both certificate and the matching private key must be installed on FanPico for HTTPS server to work.
+
+##### Install Private Key
+
+Install private key (paste contents of "key.pem" after issuing ```SYS:TLS:PKEY``` command):
+```
+SYS:TLS:PKEY
+Paste private key in PEM format:
+Private key successfully saved. (length=1679)
+```
+
+Verify that key is correct by viewing the installed key:
+```
+SYS:TLS:PKEY?
+-----BEGIN RSA PRIVATE KEY-----
+MIIEpAIBAAKCAQEAwCAasgQqmWt+PwMlpwtCwT+pMDwoBq/3MtKtYQM2keZgnZth
+cIuqUqBslnUKAOX6Rf/lpfAzc9IHsgOkykN+z5Ibh9CozqIgGlk0e0d0hH7UoDoW
+EVggDckqj1kTDK6WN41RjszIAMPXke1xAk8j14+ijvNcGzDjDq/AzdsAZEbK0LtP
+ZhHgZFhFSIoqDnVrMX9J1CjTucJ16EL1To56WicUTvCjFH1diaoB4iY3wnOOLreM
+iOzS6knMBERONDUMCMkUPy+4YOJviYp4lnIqXySWY0uRV4yxS/FN8BBJXMrr++yC
+t62ABgIYbeVnDsd2kbrXZJUq+UnmX8a7jT25UQIDAQABAoIBAQCYr+sHVvBUBW3L
+vkCKRRTEaEeZofVdezNGHNDVrKwNv71BBF+oBhdSm1QxLsrIc/027GwiOIdroJul
+CehJJuL9K+zdPyMpNQe2aPagkuUy92kb/Y3UMukmi51bVzsgdQ/FDnamunCoyvvj
+aYTKhQLDKc/TM+0bXvrUjTD5aPciuQ8MXlYY+/0wi/6PN7k2M0suvDRbVDCmzerM
+PXUWK0x2S7ZQZcC74V3ZBbD3W25CcOQaFD49+RkepdEQKzuqOj1aYFFuovOxZIuw
+cNKnMFEHPD2Y8cvzYvsWv6j1Tk7skfM8HKi+F6pXkKCUbW82xdtqH/7HEmGi2gwh
+GQbhM1VRAoGBAOtl2YJdbQUD02t5PdqFP+RA1D/Oh3+JWVALdB8cz5FIRVorl34x
+hs7PJboiYvt2vUhAJY0qvoCNmJP6JDyx+i8zvBvLDdO5cOSiukg4UQcJMUS2F+gO
+LP1Y8mMHKRbGUW+/lIqbiNxDFlqVZeDJQNFTGId3yrbAE0J35ZgNoRrnAoGBANDw
+uWfxS/D2MFqrOrtnaP3bVuV+t4GNCeJ5qJclEBNuNPJ8E3EfRXdrSXc+aff8Xb+2
+49K6QSk2u6PyUJxxT//xZJk5HArkY9qAmHSrGwXEuz45+Wwd6NzGka9fdbc+Nsw0
+Zrrko68b/PuxTgVgQlB37YJl7vXM045crVVOr3sHAoGAO197FyidYNBwOQFhmoZV
+cSrw3g8nmgF4p3ncFiTcLda+t1mbYlb3m54f8+zMboSqhVi4n/ySBDayr1A+Z5i0
+c8dmwNPcbvStBt4Mgj7CITYuWRhcu0koC9atfFDICliHHdqCittkD7pUHxDjm2jn
+kmSVIUYTuTiFIxS+sjVt1y0CgYEAjjdL+7QCPMFVqGFkWKrKi///5bWaslONptmo
+JzjS+GbLI0HQ+e6PGfmsx71z45ejOBsEdyrPr33RuoX02IdILK3iC2kT7VYHoXJm
+UwMkIYkG6hQL8ctp9NwzzWrsdQ2jvtrsEcoOn+ItECRfNsmOWbdHsrovLJ9+YCg0
+0xv71YECgYBlM7pRwlBBWmzFHetCpGEnfUKBvvSlBbwsNWYtRkf0YRjPC8rLM892
+gpdXoMlkMYLMjnMPB7SJRvdM8u4CU3ovX0uphjGC3QRCckFj0i2nxCWOWL+h6mEj
+pG1vf+HnVutc93rHVbSetmvRj2iqlfpcBULgVaGS/rKqRdlsxzqQ6w==
+-----END RSA PRIVATE KEY-----
+```
