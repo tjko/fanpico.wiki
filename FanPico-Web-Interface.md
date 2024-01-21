@@ -290,3 +290,14 @@ Q1Wa2Mq6/tLMGlrKDdSQ9RFyTBFU5XSx6TWaBKjxtW1bPUbhsRJG+4r5amIndcV0
 RI42s8CyFD1mgi6s60kfIUtKXug=
 -----END CERTIFICATE-----
 ```
+
+##### Reboot FanPico to Enable HTTPS Support
+
+After installing (or updating) certificate, FanPico must be rebooted (reset) as it only checks for certificate during boot.
+
+To reset unit use ```*RST``` command:
+```
+*RST
+```
+
+(alternatively reset unit using the RESET button)
