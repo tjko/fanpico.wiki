@@ -223,7 +223,7 @@ SYS:TLS:PKEY
 Paste private key in PEM format:
 Private key successfully saved. (length=891)
 ```
-(when pasting the PEM file contents it not echoed back)
+(system does not "echo" back the pasted PEM file)
 
 
 Verify that key is correct by viewing the installed key:
