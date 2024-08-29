@@ -12,6 +12,7 @@ This is the site for "official" documentation on FanPico.
 * [MQTT Client Tutorial](FanPico-MQTT-Tutorial)
 * [OLED (I2C) Panel Support](OLED-(I2C)-Display-Support)
 * [LCD (SPI) Panel Support](LCD-(SPI)-Panel-Connection)
+* [I2C Temperature Sensor Support](I2C-Temperature-Sensors-with-FanPico)
 * [Creating Custom (LCD) Themes](Creating-Custom-(LCD)-Themes)
 * [Creating Custom (LCD) Boot Logo](Creating-Custom-(LCD)-Boot-Logo)
 
