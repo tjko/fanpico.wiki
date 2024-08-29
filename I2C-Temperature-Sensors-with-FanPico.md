@@ -19,6 +19,8 @@ Infineon|DPS310|24bit, 0.5C accuracy|Adafruit Stemma QT module tested.
 Microchip|MCP9808|13bit, 0.25C accuracy|Adafruit module tested.
 NXP|PCT2075|11bit, 1C accuracy|Generic "no name" module tested.
 STMicroelectronics|STTS22H|16bit, 0.5C accuracy|Sparkfun QWIIC module tested.
+Texas Instruments|TMP102|12bit, 2C accuracy|Sparkfun QWIIC module tested.
+Texas Instruments|TMP117|16bit, 0.1C accuracy|Adafruit Stemma QT module tested.
 
 
 
