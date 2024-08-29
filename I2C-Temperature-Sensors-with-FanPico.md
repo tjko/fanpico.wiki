@@ -23,5 +23,21 @@ Texas Instruments|TMP102|12bit, 2C accuracy|Sparkfun QWIIC module tested.
 Texas Instruments|TMP117|16bit, 0.1C accuracy|Adafruit Stemma QT module tested.
 
 
+# Connecting I2C Sensors to FanPico
+
+FanPico boards that have I2C connectors can be used with I2C Temperature sensors.
+(early board "0804" does not have I2C pins available, but later boards support I2C sensors).
+
+
+## Connecting I2C Sensors to FanPico-0401D
+
+This board has dedicated "QWIIC" connector for easily connecting sensors from SparkFun (QWIIC) or Adafruit (Stemma QT).
+
+
+## Connecting I2C Sensors to FanPico-0804D
+
+This board does not include QWIIC connector, but there is alternate pinout connector for I2C OLED module that can be used for the purpose:
+
+
 
 
