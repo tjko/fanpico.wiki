@@ -1,3 +1,25 @@
+# I2C Temperature Sensor Support
 
 Starting from firmware version v1.7.0, FanPico supports some common I2C Temperature Sensors (up to 8 sensors is supported simultaneously).
+
+
+## Supported Sensors
+
+Currently supported sensor types/models:
+
+Manufacturer|Sensor Model/Type|Description|Notes
+------------|-----------------|-----------|-----
+Analog Devices|ADT7410|16bit, 0.5C accuracy|Adafruit Stemma QT module tested.
+ASAIR|AHT1x (AHT10, AHT11, ...)||Generic "no name" ATH10 module tested.
+ASAIR|AHT2x (AHT20, AHT21, ...)||Generic "no name" AHT21 module tested.
+AMS|AS621x (AS621x series)|AS6212 0.2C, AS6214 0.4C, AS6218 0.8C|Sparkfun QWIIC module tested.
+Bosch|BMP180|16bit, 0.5C accuracy|Generic "no name" module tested.
+Bosch|BMP280|20bit, 0.5C accuracy|Generic "no name" module tested.
+Infineon|DPS310|24bit, 0.5C accuracy|Adafruit Stemma QT module tested.
+Microchip|MCP9808|13bit, 0.25C accuracy|Adafruit module tested.
+NXP|PCT2075|11bit, 1C accuracy|Generic "no name" module tested.
+STMicroelectronics|STTS22H|16bit, 0.5C accuracy|Sparkfun QWIIC module tested.
+
+
+
 
