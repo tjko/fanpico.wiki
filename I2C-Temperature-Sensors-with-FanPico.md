@@ -13,7 +13,7 @@ Manufacturer|Sensor Model/Type|Description|Notes
 Analog Devices|ADT7410|16bit, 0.5C accuracy|Adafruit Stemma QT module tested.
 ASAIR|AHT1x (AHT10, AHT11, ...)||Generic "no name" ATH10 module tested.
 ASAIR|AHT2x (AHT20, AHT21, ...)||Generic "no name" AHT21 module tested.
-AMS|AS621x (AS621x series)|AS6212 0.2C, AS6214 0.4C, AS6218 0.8C|Sparkfun QWIIC module tested.
+AMS|AS621x series (AS6212, AS6214, AS6218)|AS6212 (0.2C), AS6214 (0.4C), AS6218 (0.8C)|Sparkfun QWIIC module tested.
 Bosch|BMP180|16bit, 0.5C accuracy|Generic "no name" module tested.
 Bosch|BMP280|20bit, 0.5C accuracy|Generic "no name" module tested.
 Infineon|DPS310|24bit, 0.5C accuracy|Adafruit Stemma QT module tested.
