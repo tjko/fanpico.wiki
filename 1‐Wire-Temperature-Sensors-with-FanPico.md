@@ -28,7 +28,11 @@ Early boards don't have dedicated connector (or built-in pull-up resistor) but c
 
 This board has dedicated "1-Wire" connector for easily connecting sensors.
 
-NOTE! Jumper next to connector is used to enable built-in 4.7K pull-up resistor. This jumper should normally be installed (unless there is need to use external pull-up resistor).
+NOTE! Jumper (JP12) next to 1-Wire connector is used to enable built-in 4.7K pull-up resistor. This jumper should normally be installed (unless there is need to use external pull-up resistor).
+
+![fanpico-0401d-1wire](https://github.com/user-attachments/assets/21d82806-1a52-44fd-8b5f-fddedbc0a69e)
+
+
 
 To use 1-Wire, support must be enabled:
 ```
