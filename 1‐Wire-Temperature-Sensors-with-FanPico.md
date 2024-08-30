@@ -20,8 +20,9 @@ DS28EA00|Temperature sensor (9-12bit)|
 
 # Connecting 1-Wire Sensors to FanPico
 
-All FanPico boards can be used with 1-Wire sensors.
-Early boards don't have dedicated connector (or built-in pull-up resistor) but can be used with appropriate cable/adapter.
+FanPico boards that have dedicated "1-Wire" connector or "LCD (SPI)" connector support 1-Wire sensors.
+
+Early boards don't dedicated connector (or built-in pull-up resistor) but can be used with appropriate cable/adapter.
 
 
 ## Connecting 1-Wire Sensors to FanPico-0401D
