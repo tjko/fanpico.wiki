@@ -89,17 +89,6 @@ CONF:SAVE
 *RST
 ```
 
-### Enable 1-Wire Support on FanPico-0804
-
-To use 1-Wire, Serial must be disabled in the configuration (there is no SPI support on this board):
-
-```
-SYS:SERIAL OFF
-SYS:ONEWIRE ON
-CONF:SAVE
-*RST
-```
-
 
 ## Identifying Connected 1-Wire Sensors
 
