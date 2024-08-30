@@ -66,7 +66,9 @@ Adapter cable (with built-in 4.7K resistor) for connecting 1-Wire sensors:
 To use 1-Wire temperature sensors,  support for 1-Wire must be enabled: ```SYS:ONEWIRE ON```
 
 
-## Enabling 1-Wire Support on FanPico-0401D
+## Enabling 1-Wire Support
+
+### Enable 1-Wire Support on FanPico-0401D
 
 To use 1-Wire, support must be enabled:
 ```
@@ -75,7 +77,7 @@ CONF:SAVE
 *RST
 ```
 
-## Enabling 1-Wire Support on FanPico-0804D
+### Enable 1-Wire Support on FanPico-0804D
 
 To use 1-Wire, SPI and Serial must be disabled in the configuration:
 
@@ -87,8 +89,7 @@ CONF:SAVE
 *RST
 ```
 
-
-## Enabling 1-Wire Support on FanPICo-0804
+### Enable 1-Wire Support on FanPico-0804
 
 To use 1-Wire, Serial must be disabled in the configuration (there is no SPI support on this board):
 
@@ -98,4 +99,18 @@ SYS:ONEWIRE ON
 CONF:SAVE
 *RST
 ```
+
+
+## Identifying Connected 1-Wire Sensors
+
+After 1-Wire support has been enabled and unit rebooted, detected 1-Wire sensors can be viewed
+usign command ```SYS:ONEWIRE:SENSORS?```
+
+For example:
+
+```
+SYS:ONEWIRE:SENSORS?
+1,280dd46900000016,24.1
+```
+
 
