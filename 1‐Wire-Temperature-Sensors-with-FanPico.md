@@ -41,6 +41,22 @@ CONF:SAVE
 
 This board does not have dedicated 1-Wire connector, but 1-Wire sensors can be connected via pins on the "LCD (SPI)" connector.
 
+### Connecting 1-Wire Sensors to "LCD (SPI)" connector
+
+Pin Label|1-Wire|Notes
+---------|------|-----
+DC|DQ (Data)|
+Vcc|Vdd|
+GND|GND|
+RST or BL|(Pull-Up)|1-Wire needs pull-up (4.7k) resistor between DQ and Vdd these pins can be used to 3.3V for the pull-up resistor.
+
+
+![lcd_spi_connector](https://github.com/user-attachments/assets/ec3361e0-b386-44d2-8984-0ca2af2801ce)
+
+
+
+
+
 To use 1-Wire, SPI and Serial must be disabled in the configuration:
 
 ```
