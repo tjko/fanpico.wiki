@@ -56,7 +56,11 @@ RST or BL|(Pull-Up)|1-Wire needs pull-up (4.7k) resistor between DQ and Vdd thes
 
 ![lcd_spi_connector-small](https://github.com/user-attachments/assets/6f331922-c940-4ab8-8df7-a80b738826bc)
 
+1-Wire sensor connected via "LCD (SPI)" connector using adapter cable:
+![fanpico-0804D-1wire_1](https://github.com/user-attachments/assets/957ed502-7d47-40f0-b294-6044c20ba63a)
 
+Adapter cable (with built-in 4.7K resistor) for connecting 1-Wire sensors:
+![1wire-adapter](https://github.com/user-attachments/assets/8861fa8c-d83c-40d2-b68a-1f53208fb3db)
 
 
 To use 1-Wire, SPI and Serial must be disabled in the configuration:
