@@ -50,9 +50,7 @@ Vcc|Vdd|
 GND|GND|
 RST or BL|(Pull-Up)|1-Wire needs pull-up (4.7k) resistor between DQ and Vdd these pins can be used to 3.3V for the pull-up resistor.
 
-
-![lcd_spi_connector](https://github.com/user-attachments/assets/ec3361e0-b386-44d2-8984-0ca2af2801ce)
-
+![lcd_spi_connector-small](https://github.com/user-attachments/assets/6f331922-c940-4ab8-8df7-a80b738826bc)
 
 
 
