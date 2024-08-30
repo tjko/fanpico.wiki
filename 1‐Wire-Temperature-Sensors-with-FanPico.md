@@ -145,7 +145,7 @@ vsensor8,manual,0.00,30
 
 
 
-If logging level is set to INFO (or higher) then when FanPico boots it will log I2C sensor initialization status during boot:
+If logging level is set to INFO (or higher) then when FanPico boots it will log 1-Wire sensor initialization status during boot:
 
 ```
 SYS:LOG INFO
@@ -173,7 +173,7 @@ Found persistent memory block
 [     0.971370][0] Uptime before soft reset: 1467s
 [     0.971576][0] RTC clock time: 2024-08-29 23:14:55
 [     0.971675][0] Initializing I2C Bus..
-[     0.971807][0] I2C Bus initalized at 1000 kHz
+[     0.971807][0] I2C Bus initialized at 1000 kHz
 [     0.974914][0] I2C Device TMP117 (at 0x48): mapped to vsensor1
 [     0.975341][0] Initializing OLED Display...
 [     1.026020][0] I2C OLED Display: SH1107 (at 3c)
