@@ -2,10 +2,10 @@
 
 Starting from firmware version v1.7.0, FanPico supports some common 1-Wire Temperature Sensors (up to 8 sensors is supported simultaneously).
 
-I2C Temperature sensors can be configured as "sources" to virtual sensors ([VSENSORS](https://github.com/tjko/fanpico/blob/main/commands.md#configurevsensorx-commands))
+1-Wire Temperature sensors can be configured as "sources" to virtual sensors ([VSENSORS](https://github.com/tjko/fanpico/blob/main/commands.md#configurevsensorx-commands))
 
 
-## Supported Sensors
+## Supported 1-Wire Sensors
 
 Currently supported sensor models:
 
@@ -24,7 +24,7 @@ All FanPico boards can be used with 1-Wire sensors.
 Early boards don't have dedicated connector (or built-in pull-up resistor) but can be used with appropriate cable/adapter.
 
 
-## Connecting I2C Sensors to FanPico-0401D
+## Connecting 1-Wire Sensors to FanPico-0401D
 
 This board has dedicated "1-Wire" connector for easily connecting sensors.
 
@@ -34,14 +34,9 @@ NOTE! Jumper (JP12) next to 1-Wire connector is used to enable built-in 4.7K pul
 
 
 
-To use 1-Wire, support must be enabled:
-```
-SYS:ONEWIRE ON
-CONF:SAVE
-*RST
-```
 
-## Connecting I2C Sensors to FanPico-0804D
+
+## Connecting 1-Wire Sensors to FanPico-0804D
 
 This board does not have dedicated 1-Wire connector, but 1-Wire sensors can be connected via pins on the "LCD (SPI)" connector.
 
@@ -63,6 +58,25 @@ Adapter cable (with built-in 4.7K resistor) for connecting 1-Wire sensors:
 ![1wire-adapter](https://github.com/user-attachments/assets/8861fa8c-d83c-40d2-b68a-1f53208fb3db)
 
 
+
+
+
+# Configuring 1-Wire Temperature Sensors
+
+To use 1-Wire temperature sensors,  support for 1-Wire must be enabled: ```SYS:ONEWIRE ON```
+
+
+## Enabling 1-Wire Support on FanPico-0401D
+
+To use 1-Wire, support must be enabled:
+```
+SYS:ONEWIRE ON
+CONF:SAVE
+*RST
+```
+
+## Enabling 1-Wire Support on FanPico-0804D
+
 To use 1-Wire, SPI and Serial must be disabled in the configuration:
 
 ```
@@ -73,4 +87,15 @@ CONF:SAVE
 *RST
 ```
 
+
+## Enabling 1-Wire Support on FanPICo-0804
+
+To use 1-Wire, Serial must be disabled in the configuration (there is no SPI support on this board):
+
+```
+SYS:SERIAL OFF
+SYS:ONEWIRE ON
+CONF:SAVE
+*RST
+```
 
