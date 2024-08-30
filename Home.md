@@ -13,6 +13,7 @@ This is the site for "official" documentation on FanPico.
 * [OLED (I2C) Panel Support](OLED-(I2C)-Display-Support)
 * [LCD (SPI) Panel Support](LCD-(SPI)-Panel-Connection)
 * [I2C Temperature Sensor Support](I2C-Temperature-Sensors-with-FanPico)
+* [1-Wire Temperature Sensor Support](1‐Wire-Temperature-Sensors-with-FanPico)
 * [Creating Custom (LCD) Themes](Creating-Custom-(LCD)-Themes)
 * [Creating Custom (LCD) Boot Logo](Creating-Custom-(LCD)-Boot-Logo)
 
