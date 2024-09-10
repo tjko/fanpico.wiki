@@ -1,8 +1,8 @@
 MQTT Client support in FanPico allows it to appear as "MQTT Sensor" in Home Assistant.
 
-FanPico support MQTT Discovery feature in Home Assistant making it easy to add FanPico units into Home Assitant.
+FanPico support MQTT Discovery feature in Home Assistant, making it easy to add FanPico units into Home Assistant.
 
-<img width="389" alt="Screenshot 2024-09-09 at 21 10 14" src="https://github.com/user-attachments/assets/9d462de8-2477-4f90-ac08-69758bef31ee">
+<img width="389" alt="Sensor Dashboard View" src="https://github.com/user-attachments/assets/9d462de8-2477-4f90-ac08-69758bef31ee">
 
 # Requirement
 
@@ -90,4 +90,11 @@ CONF:SAVE
 *RST
 ```
 
+
+# Check Sensor in Home Assistant
+
+After FanPico has rebooted, it should appear as MQTT Sensor in Home Assistant after couple minutes (assuming ```SYS:MQTT:INT:STATUS``` was set to 60 seconds earlier).
+
+
+<img width="1009" alt="Sensor Detail View" src="https://github.com/user-attachments/assets/9980f007-de8b-4200-8655-6808b5e1feed">
 
