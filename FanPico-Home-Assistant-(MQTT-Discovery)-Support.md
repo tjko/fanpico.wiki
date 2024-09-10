@@ -2,6 +2,8 @@ MQTT Client support in FanPico allows it to appear as "MQTT Sensor" in Home Assi
 
 FanPico support MQTT Discovery feature in Home Assistant making it easy to add FanPico units into Home Assitant.
 
+<img width="389" alt="Screenshot 2024-09-09 at 21 10 14" src="https://github.com/user-attachments/assets/9d462de8-2477-4f90-ac08-69758bef31ee">
+
 # Requirement
 
 To use FanPico with Home Assistant following is needed:
@@ -61,4 +63,13 @@ SYS:MQTT:INT:STATUS 60
 
 ## Configure What Information to Send to Home Assistant
 
-Next we need to 
+Next we need to configure at least 1 or more data points to send to Home Assistant:
+
+Currently supported data points are:
+- SENSORS (temperature)
+- FANS (RPM and Duty Cycle)
+- MBFANS (RPM and Ducty Cycle)
+
+
+
+
