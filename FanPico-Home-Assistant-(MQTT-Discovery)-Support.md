@@ -13,6 +13,7 @@ To use FanPico with Home Assistant following is needed:
    2. MQTT server port
    3. MQTT username
    4. MQTT password
+   5. MQTT Discovery prefix (found in Home Assistant MQTT Integration configuration, typically "homeassistant")
 
 
 # Configure FanPico as MQTT Sensor for Home Assistant
@@ -24,6 +25,7 @@ Here we assume FanPico is already configured and connected to WiFi network. See 
 
 First step is to configure MQTT Server information (hostname/IP, tcp port, username, and password).
 
+FanPico will default to port 1883 when TLS is disabled and port 8883 if TLS is enabled.
 
 This example assumes that Home Assistant is on IP address 192.168.1.10, and MQTT is not using TLS and is on default port 1883):
 ```
@@ -31,9 +33,9 @@ SYS:MQTT:SERVER 192.168.1.10
 SYS:MQTT:TLS OFF
 ```
 
-If MQTT is using non-standard port (), it can be configured as follows:
+If MQTT is using non-standard port, it can be configured as follows:
 ```
-SYS:MQTT:PORT 8883
+SYS:MQTT:PORT 1884
 ```
 
 ## Configure MQTT Credentials
@@ -46,3 +48,17 @@ SYS:MQTT:PASSWORD password123
 ```
 
 
+## Configure MQTT Discovery
+
+Next we enable Home Assistant MQTT Discovery, so that FanPico will automatically appear as sensor in Home Assistant.
+
+
+Here we assume Home Assistant is using default discovery prefix "homeassistant" and that we want to send updates every 60 seconds (default is once every 600 seconds):
+```
+SYS:MQTT:HA:DISCOVERY homeassistant
+SYS:MQTT:INT:STATUS 60
+```
+
+## Configure What Information to Send to Home Assistant
+
+Next we need to 
