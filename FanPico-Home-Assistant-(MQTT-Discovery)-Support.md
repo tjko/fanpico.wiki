@@ -72,4 +72,22 @@ Currently supported data points are:
 
 
 
+For example here we send all three temperature sensors (1,2,3) and 5 of the 8 Fan RPM speeds (1,2,5,6,7) as well as all of the motherboard (MBFAN) PWM values or duty cycles (1,2,3,4) sent by motherboard:
+
+```
+SYS:MQTT:MASK:TEMP 1-3
+SYS:MQTT:MASK:FANRPM 1-2,5-7
+SYS:MQTT:MASK:MBFANPWM 1-4
+```
+
+
+## Save Configuration
+
+Last step is to save configuration and reset (reboot) FanPico for MQTT client to get enabled during boot process:
+
+```
+CONF:SAVE
+*RST
+```
+
 
