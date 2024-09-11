@@ -1,8 +1,8 @@
-# I2C Temperature Sensor Support
+# I2C Sensor Support
 
-Starting from firmware version v1.7.0, FanPico supports some common I2C Temperature Sensors (up to 8 sensors is supported simultaneously).
+Starting from firmware version v1.7.0, FanPico supports some common I2C Environmental Sensors (up to 8 sensors is supported simultaneously).
 
-I2C Temperature sensors can be configured as "sources" to virtual sensors ([VSENSORS](https://github.com/tjko/fanpico/blob/main/commands.md#configurevsensorx-commands))
+I2C (temperature) sensors can be configured as "sources" to virtual sensors ([VSENSORS](https://github.com/tjko/fanpico/blob/main/commands.md#configurevsensorx-commands))
 
 ## Supported Sensors
 
