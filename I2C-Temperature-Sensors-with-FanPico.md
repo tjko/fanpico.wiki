@@ -18,10 +18,10 @@ Bosch|BMP180|Digital Pressure Sensor|0.5C|N/A|0.12hPa|Generic "no name" module t
 Bosch|BMP280|Digital Pressure Sensor|0.5C|N/A|0.12hPa|Generic "no name" module tested.
 Infineon|DPS310|Barometric Pressure Sensor|0.5C|N/A|0.06hPa|Adafruit Stemma QT module tested.
 Microchip|MCP9808|Digital Temperature Sensor|0.25C|N/A|N/A|Adafruit module tested.
-NXP|PCT2075|11bit, 1C accuracy|Generic "no name" module tested.
-STMicroelectronics|STTS22H|16bit, 0.5C accuracy|Sparkfun QWIIC module tested.
-Texas Instruments|TMP102|12bit, 2C accuracy|Sparkfun QWIIC module tested.
-Texas Instruments|TMP117|16bit, 0.1C accuracy|Adafruit Stemma QT module tested.
+NXP|PCT2075|Digital Temperature Sensor|1C|N/A|N/A|Generic "no name" module tested.
+STMicroelectronics|STTS22H|Temperature Sensor|0.5C|N/A|N/A|Sparkfun QWIIC module tested.
+Texas Instruments|TMP102|Digital Temperature Sensor|2C|N/A|N/A|Sparkfun QWIIC module tested.
+Texas Instruments|TMP117|Digital Temperature Sensor|0.1C|N/A|N/A|Adafruit Stemma QT module tested.
 
 
 # Connecting I2C Sensors to FanPico
