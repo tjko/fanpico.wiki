@@ -8,16 +8,16 @@ I2C Temperature sensors can be configured as "sources" to virtual sensors ([VSEN
 
 Currently supported sensor types/models:
 
-Manufacturer|Sensor Model/Type|Description|Notes
-------------|-----------------|-----------|-----
-Analog Devices|ADT7410|16bit, 0.5C accuracy|Adafruit Stemma QT module tested.
-ASAIR|AHT1x (AHT10, AHT11, ...)||Generic "no name" ATH10 module tested.
-ASAIR|AHT2x (AHT20, AHT21, ...)||Generic "no name" AHT21 module tested.
-AMS|AS621x series (AS6212, AS6214, AS6218)|AS6212 (0.2C), AS6214 (0.4C), AS6218 (0.8C)|Sparkfun QWIIC module tested.
-Bosch|BMP180|16bit, 0.5C accuracy|Generic "no name" module tested.
-Bosch|BMP280|20bit, 0.5C accuracy|Generic "no name" module tested.
-Infineon|DPS310|24bit, 0.5C accuracy|Adafruit Stemma QT module tested.
-Microchip|MCP9808|13bit, 0.25C accuracy|Adafruit module tested.
+Manufacturer|Sensor Model/Type|Description|Temperature Accuracy|Humidity Accuracy|Pressure Accuracy|Notes
+------------|-----------------|-----------|--------------------|-----------------|-----------------|-----
+Analog Devices|ADT7410|16bit Temperature sensor|0.5C|N/A|N/A|Adafruit Stemma QT module tested.
+ASAIR|AHT1x (AHT10, AHT11, ...)|Temperature and Humidity sensor|||N/A|Generic "no name" ATH10 module tested.
+ASAIR|AHT2x (AHT20, AHT21, ...)|Temperature and Humidity sensor|0.5C|3%|N/A|Generic "no name" AHT21 module tested.
+AMS|AS621x series (AS6212, AS6214, AS6218)|Temperature sensor|AS6212 (0.2C), AS6214 (0.4C), AS6218 (0.8C)|N/A|N/A|Sparkfun AS6212 QWIIC module tested.
+Bosch|BMP180|Digital Pressure Sensor|0.5C|N/A|0.12hPa|Generic "no name" module tested.
+Bosch|BMP280|Digital Pressure Sensor|0.5C|N/A|0.12hPa|Generic "no name" module tested.
+Infineon|DPS310|Barometric Pressure Sensor|0.5C|N/A|0.06hPa|Adafruit Stemma QT module tested.
+Microchip|MCP9808|Digital Temperature Sensor|0.25C|N/A|N/A|Adafruit module tested.
 NXP|PCT2075|11bit, 1C accuracy|Generic "no name" module tested.
 STMicroelectronics|STTS22H|16bit, 0.5C accuracy|Sparkfun QWIIC module tested.
 Texas Instruments|TMP102|12bit, 2C accuracy|Sparkfun QWIIC module tested.
