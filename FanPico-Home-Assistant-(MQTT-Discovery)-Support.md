@@ -1,4 +1,4 @@
-MQTT Client support in FanPico allows it to appear as "MQTT Sensor" in Home Assistant.
+MQTT Client support in FanPico allows it to appear as "MQTT Sensor" in [Home Assistant](https://www.home-assistant.io/).
 
 FanPico support MQTT Discovery feature in Home Assistant, making it easy to add FanPico units into Home Assistant.
 
