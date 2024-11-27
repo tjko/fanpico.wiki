@@ -17,7 +17,7 @@ This is the site for "official" documentation on FanPico.
 * [1-Wire Temperature Sensor Support](1‐Wire-Temperature-Sensors-with-FanPico)
 * [Creating Custom (LCD) Themes](Creating-Custom-(LCD)-Themes)
 * [Creating Custom (LCD) Boot Logo](Creating-Custom-(LCD)-Boot-Logo)
-
+* [Enclosures (3-D Printed)](FanPico-Enclosures-(3D‐Printed))
 
 ## References
 
