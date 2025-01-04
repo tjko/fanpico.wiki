@@ -8,3 +8,7 @@
 - Enclosure for the FANPICO-0401D by [wtip](https://github.com/wtip)
   ![image](https://github.com/user-attachments/assets/b8488cd4-8a4f-4a0e-b587-dd9f232159aa)
   https://www.printables.com/model/1082300-fanpico-0401d-enclosure
+
+- "Rackpico" rack-mount enclosure by [hunordori](https://github.com/hunordori/)  
+  <img width="808" alt="rackpico" src="https://github.com/user-attachments/assets/d24bfa56-1c7d-4e5c-943e-cfa0723db633" /><br>
+  https://github.com/hunordori/rackpico
