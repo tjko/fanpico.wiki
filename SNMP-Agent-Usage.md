@@ -2,6 +2,14 @@
 
 Starting from firmware version v1.7.4, SNMP Agent is available. By default SNMP agent is not active, so it must be first enabled before SNMP functionality is available.
 
+## FanPico MIBs
+
+FanPico uses Private MIB to expose Fan and Sensor information. 
+
+[FanPico MIBs](https://github.com/tjko/fanpico/tree/main/mibs)
+(these are available in the GIT repository under ```mibs/``` directory)
+
+
 ## Configure SNMP Agent
 
 To use SNMP features, SNMP Agent must be enabled:
