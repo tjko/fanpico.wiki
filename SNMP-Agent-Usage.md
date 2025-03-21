@@ -59,12 +59,12 @@ IF-MIB::ifSpeed.1 = Gauge32: 0
 ...
 ```
 
-To query all add MIBs add "." as last parameter:
+To query all MIBs, add "." as last parameter:
 ```
 $ snmpwalk -v1 -c public 192.168.4.170 .
 ```
 
-Note, unless FanPico MIB (TJKO-FanPico-MIB) is installed above command will not display names but raw OID numbers for the private MIB entries.
+Note, unless FanPico MIB (TJKO-FanPico-MIB) is installed (on your system) above command will not display names but raw OID numbers for the private MIB entries.
 
 
 If FanPico MIBs are installed on the system then the Private MIB can be queried as follows:
