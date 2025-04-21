@@ -30,15 +30,22 @@ FanPico boards that have I2C connectors can be used with I2C Temperature sensors
 (early board "0804" does not have I2C pins available, but later boards support I2C sensors).
 
 
-## Connecting I2C Sensors to FanPico-0401D
+## Connecting I2C Sensors to QWIIC Connector
 
-This board has dedicated "QWIIC" connector for easily connecting sensors from SparkFun (QWIIC) or Adafruit (Stemma QT).
+FanPico-0401D and FanPico-0804D (PCB version v1.3 and later) include QWIIC connector 
+for easily connecting sensors from SparkFun (QWIIC) or Adafruit (Stemma QT).
+
+FanPico-0401D with QWIIC / Stemma QT sensors:
+
 ![fanpico-0401D-i2c](https://github.com/user-attachments/assets/19acbaba-9e78-4791-b840-d6048440e3c2)
 
 
-## Connecting I2C Sensors to FanPico-0804D
 
-This board does not include QWIIC connector, but there is alternate pinout connector for I2C OLED module that can be used for the purpose:
+
+## Connecting I2C Sensors to older boards withouth QWIIC Connector
+
+FanPico-0804D with older PCB version (ealier than v1.3) do not include QWIIC connector,
+but there is alternate pinout connector for I2C OLED module that can be used for the purpose:
 
 ![fanpico-0804d-i2c-1](https://github.com/user-attachments/assets/c8ed21db-6351-4a76-9c52-63d52b5fff68)
 
