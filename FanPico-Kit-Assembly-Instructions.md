@@ -60,6 +60,21 @@ Next we'll want to install connectors.
 6) Finally, solder remaining connector legs. Note, it is recommended to solder only one leg at a time on each connector and then moving on to the next one.  As this will reduce risk of melting any of the plastic parts, that can happen if heating the connector too long...
 
 
+### 2.1 AUX Power Connector
+
+Newer PCBs have combination footprint for AUX power connector. This allows installing either 4-pin PC Floppy power connector or
+traditional DC power connector.
+
+Floppy Connector:
+
+![floppy_connector](https://github.com/user-attachments/assets/e71ed343-2d4c-4d95-bc53-7adb6c0e6dfb)
+
+
+DC Connector:
+
+![dc_connector](https://github.com/user-attachments/assets/19199b4b-72eb-4e87-8331-1c164cb97301)
+
+
 ## 3. Installing Jumpers
 
 1) First we'll want to prepare (11) jumpers by inserting the jumper links to them. This is not strictly necessary, but makes it easier to align the headers in the step #5.
