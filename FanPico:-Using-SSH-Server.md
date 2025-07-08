@@ -11,7 +11,6 @@ To be able to use SSH server functionality, server must be enabled to start duri
 First enable server (to start during next boot):
 ```
 SYS:SSH:SERVER ON
-CONF:SAVE
 ```
 
 Next generate private keys for the server:
@@ -43,7 +42,6 @@ To enable password based authentication, username and password must be set:
 ```
 SYS:SSH:USER jack
 SYS:SSH:PASS jackspassword
-CONF:SAVE
 ```
 (password is hashed using Linux SHA-512-Crypt algorithm and resulting hash is stored in the system configuration)
 
@@ -97,4 +95,15 @@ SYS:SSH:PUBKEY?
 ```
 
 (to remove public keys ```SYS:SSH:PUBKEY:DEL``` command can be used)
+
+
+# Save Configuration
+
+After SSH Server is configured, don't forget to save the new configuration.
+
+To save configuration and reboot unit:
+```
+CONF:SAVE
+*RST
+```
 
