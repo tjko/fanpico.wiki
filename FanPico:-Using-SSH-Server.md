@@ -3,6 +3,8 @@ FanPico incorporates SSH Server starting from firmware version v1.7.6. Earlier v
 Currently SSH Server support only ECC (elliptic curve cryptography) algorithms (as RSA uses lot of memory and runs rather slow on Pico).
 Thus relatively new SSH client is needed to connect to FanPico using SSH.
 
+![](https://github.com/tjko/pico-sshd/blob/main/images/pico-sshd_demo.png)
+
 
 # Enabling SSH Server
 
