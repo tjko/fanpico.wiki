@@ -41,8 +41,8 @@ FanPico supports both password and public key authentication. For password authe
 
 To enable password based authentication, username and password must be set:
 ```
-SYS:SSH:USER user1
-SYS:SSH:PASS password1
+SYS:SSH:USER jack
+SYS:SSH:PASS jackspassword
 CONF:SAVE
 ```
 (password is hashed using Linux SHA-512-Crypt algorithm and resulting hash is stored in the system configuration)
@@ -75,3 +75,26 @@ To configure public-key authentication username and (ssh) public-key must be add
 
 Public key must be in "OpenSSH" format and can be found in the .pub file that _ssh-keygen_ command generates.
 Typically ED25519 public key is found in _id_ed25519.pub_ file and ECDSA key in _id_ecdsa.pub_ file.
+
+Here is example what ED25519 public key looks like:
+```
+ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIG2ahc7wk+D85nvKoeIWxMzU0pfNlerHiF0Ri04smvwZ bilbo@shire
+```
+
+To enable user "bilbo" to login with the private key that matches above public key, following command could be used:
+```
+SYS:SSH:PUBKEY:ADD bilbo ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIG2ahc7wk+D85nvKoeIWxMzU0pfNlerHiF0Ri04smvwZ tjko@pidesk
+CONF:SAVE
+```
+
+#### Viewing Configured Public-Keys
+
+To view currently configured "users" and their public keys, following command can be used:
+```
+SYS:SSH:PUBKEY?
+1: admin, ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBH+E8WDRmrU2fKizKDyQXdLj3YGh7w5Wl7F2clpzHvGWIoBAJ/nsyUpMCqujzG7eD0EOKukBcb6vqyf2IQ96GLU= bofh
+2: bilbo, ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIG2ahc7wk+D85nvKoeIWxMzU0pfNlerHiF0Ri04smvwZ bilbo@shire
+```
+
+(to remove public keys ```SYS:SSH:PUBKEY:DEL``` command can be used)
+
