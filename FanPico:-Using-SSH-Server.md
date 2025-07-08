@@ -101,7 +101,7 @@ SYS:SSH:PUBKEY?
 
 # Save Configuration
 
-After SSH Server is configured, don't forget to save the new configuration.
+After SSH Server is configured, don't forget to save the new configuration before rebooting unit to enable SSH server.
 
 To save configuration and reboot unit:
 ```
