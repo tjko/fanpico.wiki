@@ -51,14 +51,14 @@ SYS:SSH:PASS jackspassword
 To use public key authentication, first generate a (ED25519 or ECDSA) key-pair.
 Probably easiest way is to use ```ssh-keygen``` command included with OpenSSH.
 
+### Generate secret and public key pair
+
 #### Generating ED25519 key-pair
 
 To generate ED25519 key-pair pass "ed25519" to -t parameter when invoking ssh-keygen command:
 ```
 $ ssh-keygen -t ed25519
 ```
-
-### Generate secret and public key pair
 
 #### Generating ECDSA key-pair
 
