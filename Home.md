@@ -9,6 +9,7 @@ This is the site for "official" documentation on FanPico.
 * [Command Reference](https://github.com/tjko/fanpico/blob/main/commands.md)
 * [FanPico Monitor](https://github.com/tjko/fanpico-monitor) - sample monitoring application (Python)
 * [FanPico Network Interface](FanPico-Web-Interface) - WiFi Network Setup
+* [FanPico HTTP Server](Fanpico-HTTP-Server)
 * [FanPico SSH Server](Fanpico-Using-SSH-Server)
 * [MQTT Client Tutorial](FanPico-MQTT-Tutorial)
 * [Home Assistant (MQTT Discovery) Support](FanPico-Home-Assistant-(MQTT-Discovery)-Support)
