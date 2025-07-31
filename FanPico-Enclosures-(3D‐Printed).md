@@ -13,5 +13,8 @@
   <img width="808" alt="rackpico" src="https://github.com/user-attachments/assets/d24bfa56-1c7d-4e5c-943e-cfa0723db633" /><br>
   https://github.com/hunordori/rackpico
 
-- FanPico DIN rail mount by KaosuNeko: https://www.thingiverse.com/thing:6364346
+- FanPico DIN rail mount by KaosuNeko: 
 <img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/dbc08bbb-2d9a-42e1-8d68-8fc1bb5ec855" />
+  https://www.thingiverse.com/thing:6364346
+
+
