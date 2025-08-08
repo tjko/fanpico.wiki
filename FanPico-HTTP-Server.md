@@ -143,9 +143,38 @@ $ curl http://192.168.1.200/status.json
 
 ## TLS/SSL Configuration
 
-There is limited TLS support starting firmware v1.6.0.  In general, TLS on MQTT Client works fine. But enabling HTTPS support on the Web interface is rather slow.  HTTPS works "ok" with 1024bit RSA keys, but with 2048bit (or longer) RSA keys TLS handshake takes several seconds.
+There is limited TLS support starting firmware v1.6.0.  In general, TLS on MQTT Client works fine. But enabling HTTPS support on the Web interface is rather slow if using RSA based certificates. HTTPS works "ok" with 1024bit RSA keys, but with 2048bit (or longer) RSA keys TLS handshake takes several seconds.
+However, using ECDSA based certificates seems to work much better (but requires recent Browser/OS on client side).
 
-### Generating Test TLS Certificate
+
+### Generating Test ECDSA TLS Certificate
+This is short example on generating test (dummy) TLS certificate to test with.
+
+#### Generate Private Key
+
+First we need to generate private key (here we use NIST-P256 curve):
+
+```
+openssl ecparam -name prime256v1 -genkey -out key.pem
+openssl ec -in key.pem -pubout -out pubkey.pem
+```
+
+#### Generate Self-Signed Certificate
+
+First, we need to generate CSR (Certificate Signing Request):
+```
+openssl req -new -key key.pem -out csr.pem -subj "/CN=fanpico.mydomain.com"
+```
+
+
+Next we create self-signed certificate using the private key and the certificate request:
+```
+openssl req -x509 -days 3650 -key key.pem -in csr.pem -out cert.pem -addext "subjectAltName=DNS:fanpico.mydomain.com,IP:192.168.1.42"
+```
+
+
+
+### Generating Test RSA TLS Certificate
 
 This is short example on generating test (dummy) TLS certificate to test with.
 
