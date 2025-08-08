@@ -144,11 +144,12 @@ $ curl http://192.168.1.200/status.json
 ## TLS/SSL Configuration
 
 There is limited TLS support starting firmware v1.6.0.  In general, TLS on MQTT Client works fine. But enabling HTTPS support on the Web interface is rather slow if using RSA based certificates. HTTPS works "ok" with 1024bit RSA keys, but with 2048bit (or longer) RSA keys TLS handshake takes several seconds.
-However, using ECDSA based certificates seems to work much better (but requires recent Browser/OS on client side).
+
+However, using ECDSA based certificates seems to work much better (but requires relatively new Browser/OS on client side).
 
 
 ### Generating Test ECDSA TLS Certificate
-This is short example on generating test (dummy) TLS certificate to test with.
+This is short example on generating test (dummy) ECDSA certificate to test with.
 
 #### Generate Private Key
 
@@ -176,7 +177,7 @@ openssl req -x509 -days 3650 -key key.pem -in csr.pem -out cert.pem -addext "sub
 
 ### Generating Test RSA TLS Certificate
 
-This is short example on generating test (dummy) TLS certificate to test with.
+This is short example on generating test (dummy) RSA certificate to test with.
 
 #### Generate Private Key
 
@@ -218,22 +219,18 @@ Private key successfully saved. (length=891)
 Verify that key is correct by viewing the installed key:
 ```
 SYS:TLS:PKEY?
------BEGIN RSA PRIVATE KEY-----
-MIICXwIBAAKBgQD5lpK9V/w7CwD4pNOnQd8B73kXv+vBWQERqpjt1b9nmQdyO+8w
-Lc4X/IEwT9v/+7AMAbhayI+tb58AYzZ9wVTpY206dQHvkI7eJHkRqojMnshAsuCL
-tV1LoRypMysTVU3OD8mKS2u9Urfu42+heCFMJxQPSLiICMQMD0TYBxKDvwIDAQAB
-AoGBAIVu74JUsJ9sMZe8nv7zY2MogOemjkau67hjKSE1vf+Hu4hh7G0of98o+nQ2
-rZo8F5FDtiiqws1pOGs/n1k568dQOgSABrx/cQ+shwnk4DPn2fpOBtbtBg5kP38F
-8JicR7pWmFdt5A6SHne7pAd+BW15s1u4oyAHk25sgabEzgdRAkEA/7eoCyrF5W7Z
-UurGfnQzqT7jx2hxXSCgI77g7/OzXsJ0g7lfnzjcpy5eEM0KP+qcg+MTBMCkspvb
-ECGjRTOFWQJBAPndLsujF6YwZjfSEPRB82+WE0MndfKypVmYH4lIHhLJ/eJKTCoL
-HKfY5sTiyuBpR8fzriatbAem5PynGiS69tcCQQCciBq4gz1SfXFQvWA2BgGdp16d
-MQS74f3FA9IDcCUra1MRUwcCmzcOq2ZvWGPezklyvixlK1tl7dvB2yVrdec5AkEA
-7hBph6hq3fL7UXAaqz8zHDxXOgKdBJJlrMmeMoS98pT2CudTTjOsJ9gnd6vGNK7a
-r45jfYJ6jYfcYUUtSZXBnQJBAP00vtZAN+Rhun5iB/J6yGC4lvJ6/0qDL/LIdUaM
-2hXc2Bqx7cN3vRh7rcc95sy6w7XgiVQaSZQCFWyj+66Zep0=
------END RSA PRIVATE KEY-----
-
+-----BEGIN CERTIFICATE-----
+MIIBvDCCAWOgAwIBAgIUUwnhkl3BWqwoEAeBGWlZyo5QA9wwCgYIKoZIzj0EAwIw
+IDEeMBwGA1UEAwwVZmFucGljbzEubXlkb21haW4uY29tMB4XDTI1MDgwODAyMjAz
+NVoXDTM1MDgwNjAyMjAzNVowIDEeMBwGA1UEAwwVZmFucGljbzEubXlkb21haW4u
+Y29tMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE5JmbfVtzvwIE+XPaMW9MT4lG
+glE0xyodoEaKTNwuG8VsNnjNvMZUflLO62OT+hHzXZRuvIFi5Ji/YEi0cJ8el6N7
+MHkwHQYDVR0OBBYEFIZ6veeRKVUNo4msT60XoH1e4ATvMB8GA1UdIwQYMBaAFIZ6
+veeRKVUNo4msT60XoH1e4ATvMA8GA1UdEwEB/wQFMAMBAf8wJgYDVR0RBB8wHYIV
+ZmFucGljbzEubXlkb21haW4uY29thwTAqAEqMAoGCCqGSM49BAMCA0cAMEQCIAY+
+ml1NpaJBBIcMSOmtTQdaCn0yl61PSg8vjMTSrXv2AiAkbFYL+/HtZCYQgP7Je4J6
+ypf+Gw1eYjDwo9kDAnuutg==
+-----END CERTIFICATE-----
 ```
 
 ##### Install Certificate
@@ -248,21 +245,11 @@ Certificate successfully saved. (length=834)
 Verify that certificate is correct:
 ```
 SYS:TLS:CERT?
------BEGIN CERTIFICATE-----
-MIICOzCCAaSgAwIBAgIUHVB3Id+c9L86X7Cjx2pi3Jn5U8YwDQYJKoZIhvcNAQEL
-BQAwHzEdMBsGA1UEAwwUZmFucGljby5teWRvbWFpbi5jb20wHhcNMjQwMTIxMTkz
-MzA0WhcNMzQwMTE4MTkzMzA0WjAfMR0wGwYDVQQDDBRmYW5waWNvLm15ZG9tYWlu
-LmNvbTCBnzANBgkqhkiG9w0BAQEFAAOBjQAwgYkCgYEA+ZaSvVf8OwsA+KTTp0Hf
-Ae95F7/rwVkBEaqY7dW/Z5kHcjvvMC3OF/yBME/b//uwDAG4WsiPrW+fAGM2fcFU
-6WNtOnUB75CO3iR5EaqIzJ7IQLLgi7VdS6EcqTMrE1VNzg/JiktrvVK37uNvoXgh
-TCcUD0i4iAjEDA9E2AcSg78CAwEAAaN0MHIwHQYDVR0OBBYEFDVNfdeMTRNV8y96
-UCm2XciMW6dOMB8GA1UdIwQYMBaAFDVNfdeMTRNV8y96UCm2XciMW6dOMA8GA1Ud
-EwEB/wQFMAMBAf8wHwYDVR0RBBgwFoIUZmFucGljby5teWRvbWFpbi5jb20wDQYJ
-KoZIhvcNAQELBQADgYEAL6SiKzHeYwS7H959sD6uoAiUQYA7S4WFlUnsUIhA5RKz
-21N+E7/4b9kQUKEPW5aNoD5Ncbz+8v12JJKZNSQFkG2I6KJgx3IHqsIvU/xtTVTR
-QWoUdHtSfxW38JbN5trz8CNYyniCMpFc8pg1Rmj87Qgl0vOSFjuXMA/St8ijprM=
------END CERTIFICATE-----
-
+-----BEGIN EC PRIVATE KEY-----
+MHcCAQEEIPDvvSMZKV8PXvuaS5JVM/pL/sDitnOGHUCra8m1huVfoAoGCCqGSM49
+AwEHoUQDQgAE5JmbfVtzvwIE+XPaMW9MT4lGglE0xyodoEaKTNwuG8VsNnjNvMZU
+flLO62OT+hHzXZRuvIFi5Ji/YEi0cJ8elw==
+-----END EC PRIVATE KEY-----
 ```
 
 ##### Reboot FanPico to Enable HTTPS Support
