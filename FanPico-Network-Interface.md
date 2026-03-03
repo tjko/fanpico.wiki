@@ -46,3 +46,20 @@ SYS:WIFI:STAT?
 When connected to network first field returned should be "1" (see command description for list of possible status codes).
 
 
+Latest firmware versions also implment [SYS:WIFI:INFO?](https://github.com/tjko/fanpico/blob/main/commands.md#systemwifiinfo) command to display detailed information about WiFi network interface status:
+```
+SYS:WIFI:INFO?
+ Network Link: Up
+  WiFi Status: Link Up (0 days, 02:08:01 since last change)
+  MAC Address: 28:cd:c1:11:f1:dc
+  DHCP Client: Enabled
+DHCP Hostname: FanPico-e6614c411b7ca432
+
+   IP Address: 192.168.1.170
+      Netmask: 255.255.255.0
+      Gateway: 192.168.1.1
+
+  DNS Servers: 192.168.1.2, 192.168.1.3
+  NTP Servers: 192.168.1.2
+   Log Server: 192.168.1.4
+```
