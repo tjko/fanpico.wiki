@@ -1,4 +1,4 @@
-FanPico incorporates SSH Server starting from firmware version v1.7.6 (earlier versions only had Telnet server available).
+FanPico incorporates SSH Server ([wolfSSH](https://www.wolfssl.com/products/wolfssh/)) starting from firmware version v1.7.6 (earlier versions only had Telnet server available).
 
 Currently SSH Server only supports ECC (elliptic curve cryptography) algorithms (as RSA uses lot of memory and runs rather slow on Pico).
 Thus relatively new SSH client is needed to connect to FanPico using SSH.
