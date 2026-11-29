@@ -555,9 +555,9 @@ Now all the case fans are temperature controlled, following the speed (PWM) mapp
 
 If using _Pico W_ in FanPico, then it is possible connect unit to network.
 
-See [FanPico Web Interface](../FanPico-Network-Interface) wiki page for details on configuring network.
+See [FanPico Web Interface](FanPico-Network-Interface) wiki page for details on configuring network.
 
-If planning on using MQTT see: [FanPico MQTT Client Configuration](../FanPico-MQTT-Tutorial)
+If planning on using MQTT see: [FanPico MQTT Client Configuration](FanPico-MQTT-Tutorial)
 
 
 ### Saving Configuration
